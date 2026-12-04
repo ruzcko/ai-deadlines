@@ -1,15 +1,15 @@
 {
  "key": "naacl",
  "title": "NAACL",
- "fetched_at": "2026-11-08T15:56:51Z",
+ "fetched_at": "2026-12-04T18:00:41Z",
  "urls": [
   "https://2027.naacl.org/"
  ],
  "errors": [],
- "content_hash": "06b2d1056389773d",
+ "content_hash": "64c1b22e567767df",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 903,
+  "input": 933,
   "output": 679
  },
  "found_dates": true,

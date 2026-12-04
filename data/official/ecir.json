@@ -1,12 +1,12 @@
 {
  "key": "ecir",
  "title": "ECIR",
- "fetched_at": "2026-11-07T15:55:04Z",
+ "fetched_at": "2026-12-04T17:59:45Z",
  "urls": [
   "https://www.ecir2027.co.uk/"
  ],
  "errors": [],
- "content_hash": "69dd194bc3e6d3cc",
+ "content_hash": "b188309c1dda36ec",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 1453,
@@ -78,7 +78,7 @@
   },
   {
    "label": "Workshop proposal notifications",
-   "type": "workshop",
+   "type": "notification",
    "date": "2026-10-19",
    "time": null,
    "timezone": null,
@@ -175,7 +175,7 @@
   {
    "label": "Regular registration deadline",
    "type": "registration",
-   "date": "2027-02-08",
+   "date": "2027-02-04",
    "time": null,
    "timezone": null,
    "tentative": false

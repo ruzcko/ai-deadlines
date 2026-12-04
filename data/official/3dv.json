@@ -1,16 +1,16 @@
 {
  "key": "3dv",
  "title": "3DV",
- "fetched_at": "2026-10-31T15:13:19Z",
+ "fetched_at": "2026-12-04T17:56:14Z",
  "urls": [
   "https://3dvconf.github.io/2027/"
  ],
  "errors": [],
- "content_hash": "965740bc5eed25cd",
+ "content_hash": "abe10cf091edecf3",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 953,
-  "output": 186
+  "input": 930,
+  "output": 189
  },
  "found_dates": true,
  "year": 2027,
@@ -21,9 +21,9 @@
  "conference_end": "2027-04-09",
  "milestones": [
   {
-   "label": "Final Notification",
-   "type": "notification",
-   "date": "2026-12-02",
+   "label": "Call for Nectar Track contributions",
+   "type": "other",
+   "date": "2027-02-15",
    "time": null,
    "timezone": null,
    "tentative": false

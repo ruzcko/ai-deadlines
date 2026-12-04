@@ -1,28 +1,28 @@
 {
  "key": "hicss",
  "title": "HICSS",
- "fetched_at": "2026-11-11T17:13:09Z",
+ "fetched_at": "2026-12-04T18:07:40Z",
  "urls": [
   "https://hicss.hawaii.edu/"
  ],
  "errors": [],
- "content_hash": "64dba7674abb63cd",
+ "content_hash": "69473f2ab3e5e4a6",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 954,
-  "output": 339
+  "input": 992,
+  "output": 346
  },
  "found_dates": true,
  "year": 2027,
  "city": "Big Island",
- "country": "USA",
+ "country": "United States",
  "venue": "Hilton Waikoloa Village",
  "conference_start": "2027-01-05",
  "conference_end": "2027-01-08",
  "milestones": [
   {
    "label": "Deadline for proposal",
-   "type": "other",
+   "type": "paper",
    "date": "2026-12-01",
    "time": "23:59",
    "timezone": "HST",
@@ -38,13 +38,13 @@
   },
   {
    "label": "Deadline for slides for your talk, if your proposal is accepted",
-   "type": "other",
+   "type": "camera_ready",
    "date": "2026-12-30",
    "time": "23:59",
    "timezone": "HST",
    "tentative": false
   }
  ],
- "tracks_note": "Dates are for the Digital and Social Media Track Ignite presentations.",
+ "tracks_note": "Dates are for the Digital and Social Media Track's Ignite presentation session.",
  "follow_url": null
 }

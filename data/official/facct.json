@@ -1,15 +1,15 @@
 {
  "key": "facct",
  "title": "FAccT",
- "fetched_at": "2026-10-17T12:43:15Z",
+ "fetched_at": "2026-12-04T17:47:57Z",
  "urls": [
   "https://facctconference.org/2026/index.html"
  ],
  "errors": [],
- "content_hash": "a4ef8a1678b8a079",
+ "content_hash": "49e6a2bc2b7f88b1",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1460,
+  "input": 1463,
   "output": 373
  },
  "found_dates": true,
