@@ -1,17 +1,17 @@
 {
  "key": "coling",
  "title": "COLING",
- "fetched_at": "2026-11-19T18:37:29Z",
+ "fetched_at": "2026-12-05T17:54:05Z",
  "urls": [
   "https://www.aclweb.org/portal/content/32nd-international-conference-computational-linguistics-coling-2027",
   "https://2027.coling-iccl.org/"
  ],
  "errors": [],
- "content_hash": "8f4121a53cd229e5",
+ "content_hash": "9f3d140195ab3dd2",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1650,
-  "output": 350
+  "input": 1685,
+  "output": 322
  },
  "found_dates": true,
  "year": 2027,
@@ -31,7 +31,7 @@
   },
   {
    "label": "Commitment after meta-reviews",
-   "type": "other",
+   "type": "paper",
    "date": "2026-12-23",
    "time": "23:59",
    "timezone": "AoE",
@@ -46,6 +46,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "COLING 2027 adopted the ACL Rolling Review (ARR) system with submissions via the ARR 2026 October cycle.",
+ "tracks_note": null,
  "follow_url": null
 }

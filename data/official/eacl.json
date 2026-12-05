@@ -1,17 +1,17 @@
 {
  "key": "eacl",
  "title": "EACL",
- "fetched_at": "2026-11-24T19:57:38Z",
+ "fetched_at": "2026-12-05T17:55:19Z",
  "urls": [
   "https://2027.eacl.org/calls/papers/",
   "https://2027.eacl.org"
  ],
  "errors": [],
- "content_hash": "b54660b5f33777d2",
+ "content_hash": "9cf1e2e948b037e8",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 4072,
-  "output": 772
+  "input": 4075,
+  "output": 824
  },
  "found_dates": true,
  "year": 2027,
@@ -38,7 +38,7 @@
    "tentative": false
   },
   {
-   "label": "Author response period (start)",
+   "label": "Author response period",
    "type": "rebuttal_start",
    "date": "2026-09-14",
    "time": null,
@@ -46,19 +46,27 @@
    "tentative": false
   },
   {
-   "label": "Author response period (end)",
+   "label": "Author response period end",
    "type": "rebuttal_end",
    "date": "2026-09-19",
-   "time": "23:59",
-   "timezone": "AoE",
+   "time": null,
+   "timezone": null,
    "tentative": false
   },
   {
-   "label": "Reviewer engagement and Author-reviewer discussion",
+   "label": "Reviewer engagement and Author-reviewer discussion start",
+   "type": "other",
+   "date": "2026-09-20",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "Reviewer engagement and Author-reviewer discussion end",
    "type": "other",
    "date": "2026-09-24",
-   "time": "23:59",
-   "timezone": "AoE",
+   "time": null,
+   "timezone": null,
    "tentative": false
   },
   {

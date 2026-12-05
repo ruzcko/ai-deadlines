@@ -1,15 +1,15 @@
 {
  "key": "chil",
  "title": "CHIL",
- "fetched_at": "2026-11-15T16:28:09Z",
+ "fetched_at": "2026-12-05T17:45:47Z",
  "urls": [
   "https://chil.ahli.cc/submit/call-for-papers/"
  ],
  "errors": [],
- "content_hash": "af6af0684bb9e447",
+ "content_hash": "bf4161b05ea9c1a3",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 3687,
+  "input": 3689,
   "output": 613
  },
  "found_dates": true,

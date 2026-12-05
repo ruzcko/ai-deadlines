@@ -1,16 +1,16 @@
 {
  "key": "eurographics",
  "title": "Eurographics",
- "fetched_at": "2026-11-27T18:54:41Z",
+ "fetched_at": "2026-12-05T17:57:05Z",
  "urls": [
   "https://eg2027.isti.cnr.it/"
  ],
  "errors": [],
- "content_hash": "20c7f62c7eb34e54",
+ "content_hash": "32593cdf71a00de4",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 797,
-  "output": 199
+  "output": 197
  },
  "found_dates": true,
  "year": 2027,
@@ -29,6 +29,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates extracted are for the STAR (State of the Art Reports) track.",
+ "tracks_note": "Dates are specified for State of the Art Reports (STAR).",
  "follow_url": null
 }

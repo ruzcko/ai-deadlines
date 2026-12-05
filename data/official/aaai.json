@@ -1,24 +1,24 @@
 {
  "key": "aaai",
  "title": "AAAI",
- "fetched_at": "2026-11-15T16:36:50Z",
+ "fetched_at": "2026-12-05T17:46:27Z",
  "urls": [
   "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
   "https://aaai.org/conference/aaai/aaai-27/submission-instructions",
   "https://aaai.org/conference/aaai/aaai-27/"
  ],
  "errors": [],
- "content_hash": "ebb0d5ff19d9bc72",
+ "content_hash": "7759a812a6ea8839",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 9503,
-  "output": 822
+  "input": 9602,
+  "output": 832
  },
  "found_dates": true,
  "year": 2027,
  "city": "Montréal",
  "country": "Canada",
- "venue": null,
+ "venue": "Palais des congrès de Montréal",
  "conference_start": "2027-02-16",
  "conference_end": "2027-02-23",
  "milestones": [
@@ -71,7 +71,7 @@
    "tentative": false
   },
   {
-   "label": "Author feedback window",
+   "label": "Author feedback window starts",
    "type": "rebuttal_start",
    "date": "2026-10-24",
    "time": null,
@@ -79,7 +79,7 @@
    "tentative": false
   },
   {
-   "label": "Author feedback window",
+   "label": "Author feedback window ends",
    "type": "rebuttal_end",
    "date": "2026-10-31",
    "time": null,
@@ -103,6 +103,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates correspond to the Main Technical Track; deadlines are track-specific.",
+ "tracks_note": "Dates listed are for the Main Technical Track; special tracks follow separate schedules.",
  "follow_url": null
 }

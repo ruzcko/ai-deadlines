@@ -1,18 +1,18 @@
 {
  "key": "iclr",
  "title": "ICLR",
- "fetched_at": "2026-11-15T16:26:07Z",
+ "fetched_at": "2026-12-05T17:45:07Z",
  "urls": [
   "https://iclr.cc/Conferences/2027/CallForPapers",
   "https://iclr.cc/Conferences/2027/Dates",
   "https://iclr.cc/Conferences/2027"
  ],
  "errors": [],
- "content_hash": "83ea4de28773a91c",
+ "content_hash": "880cd34393e6eec4",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 2992,
-  "output": 564
+  "input": 2967,
+  "output": 706
  },
  "found_dates": true,
  "year": 2027,
@@ -43,7 +43,7 @@
    "type": "review_release",
    "date": "2026-11-05",
    "time": null,
-   "timezone": null,
+   "timezone": "AoE",
    "tentative": false
   },
   {
@@ -51,7 +51,7 @@
    "type": "rebuttal_start",
    "date": "2026-11-05",
    "time": null,
-   "timezone": null,
+   "timezone": "AoE",
    "tentative": false
   },
   {
@@ -59,7 +59,23 @@
    "type": "rebuttal_end",
    "date": "2026-11-18",
    "time": null,
-   "timezone": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Reviewer-AC discussion begins",
+   "type": "other",
+   "date": "2026-11-19",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Reviewer-AC discussion ends",
+   "type": "other",
+   "date": "2026-12-16",
+   "time": null,
+   "timezone": "AoE",
    "tentative": false
   },
   {
@@ -67,7 +83,7 @@
    "type": "notification",
    "date": "2026-12-16",
    "time": null,
-   "timezone": null,
+   "timezone": "AoE",
    "tentative": false
   },
   {

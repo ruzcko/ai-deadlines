@@ -1,16 +1,16 @@
 {
  "key": "cec",
  "title": "CEC",
- "fetched_at": "2026-11-19T18:07:48Z",
+ "fetched_at": "2026-12-05T17:50:25Z",
  "urls": [
   "http://ieeecec.org"
  ],
  "errors": [],
- "content_hash": "1bedab1efa5057d2",
+ "content_hash": "4b389f11709529bc",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 2805,
-  "output": 302
+  "input": 2811,
+  "output": 506
  },
  "found_dates": true,
  "year": 2027,
@@ -69,6 +69,6 @@
    "tentative": false
   }
  ],
- "tracks_note": null,
+ "tracks_note": "Dates cover both Full Paper and Short Paper submissions.",
  "follow_url": null
 }

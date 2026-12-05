@@ -1,16 +1,16 @@
 {
  "key": "aamas",
  "title": "AAMAS",
- "fetched_at": "2026-11-25T19:17:49Z",
+ "fetched_at": "2026-12-05T17:56:11Z",
  "urls": [
   "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
  ],
  "errors": [],
- "content_hash": "9779e6e3c7a38b9a",
+ "content_hash": "eeb7d768da28be68",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1304,
-  "output": 721
+  "input": 1202,
+  "output": 716
  },
  "found_dates": true,
  "year": 2027,
@@ -21,7 +21,15 @@
  "conference_end": "2027-05-07",
  "milestones": [
   {
-   "label": "Abstract submission",
+   "label": "Early Registration Deadline",
+   "type": "registration",
+   "date": "2027-03-17",
+   "time": null,
+   "timezone": null,
+   "tentative": true
+  },
+  {
+   "label": "Abstract Deadline",
    "type": "abstract",
    "date": "2026-10-01",
    "time": null,
@@ -29,7 +37,7 @@
    "tentative": false
   },
   {
-   "label": "Paper submission",
+   "label": "Paper Deadline",
    "type": "paper",
    "date": "2026-10-08",
    "time": null,
@@ -37,7 +45,7 @@
    "tentative": false
   },
   {
-   "label": "Rebuttal period start",
+   "label": "Rebuttal Period start",
    "type": "rebuttal_start",
    "date": "2026-11-20",
    "time": null,
@@ -45,7 +53,7 @@
    "tentative": false
   },
   {
-   "label": "Rebuttal period end",
+   "label": "Rebuttal Period end",
    "type": "rebuttal_end",
    "date": "2026-11-24",
    "time": null,
@@ -53,7 +61,7 @@
    "tentative": false
   },
   {
-   "label": "Author notification",
+   "label": "Notification",
    "type": "notification",
    "date": "2026-12-21",
    "time": null,
@@ -61,7 +69,7 @@
    "tentative": false
   },
   {
-   "label": "Camera-ready paper",
+   "label": "Camera-Ready Deadline",
    "type": "camera_ready",
    "date": "2027-01-25",
    "time": null,
@@ -69,7 +77,7 @@
    "tentative": false
   },
   {
-   "label": "Workshop Proposal Submission Deadline",
+   "label": "Workshops Proposal Deadline",
    "type": "workshop",
    "date": "2026-10-29",
    "time": null,
@@ -77,22 +85,14 @@
    "tentative": false
   },
   {
-   "label": "Tutorial Proposal Submission",
+   "label": "Tutorials Proposal Deadline",
    "type": "tutorial",
    "date": "2026-12-10",
    "time": null,
    "timezone": null,
    "tentative": false
-  },
-  {
-   "label": "AAMAS 2027 Early Registration Deadline",
-   "type": "registration",
-   "date": "2027-03-17",
-   "time": null,
-   "timezone": null,
-   "tentative": true
   }
  ],
- "tracks_note": "Main research track dates reported; dates for Blue Sky Ideas, Fast Tracks, Demonstrations, and Doctoral Consortium are also provided on the page.",
+ "tracks_note": "Dates are reported for the Main Track; additional tracks listed include Blue Sky Ideas, AAAI Fast Track, Demonstrations, Competition Proposals, and Doctoral Consortium.",
  "follow_url": null
 }

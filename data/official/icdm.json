@@ -1,16 +1,16 @@
 {
  "key": "icdm",
  "title": "ICDM",
- "fetched_at": "2026-11-19T18:19:29Z",
+ "fetched_at": "2026-12-05T17:52:21Z",
  "urls": [
   "http://icdm2026.neu.edu.cn/"
  ],
  "errors": [],
- "content_hash": "09c5a52a56f6ae68",
+ "content_hash": "608c54dc240bb3cd",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 3336,
-  "output": 361
+  "input": 3333,
+  "output": 365
  },
  "found_dates": true,
  "year": 2026,
@@ -21,7 +21,7 @@
  "conference_end": "2026-11-15",
  "milestones": [
   {
-   "label": "Workshop proposals",
+   "label": "Workshop proposals are due",
    "type": "workshop",
    "date": "2026-03-14",
    "time": null,
@@ -29,16 +29,16 @@
    "tentative": false
   },
   {
-   "label": "Main Conference Full Paper Submission",
-   "type": "paper",
+   "label": "Tutorial proposals are due",
+   "type": "tutorial",
    "date": "2026-06-06",
    "time": null,
    "timezone": null,
    "tentative": false
   },
   {
-   "label": "Tutorial proposals",
-   "type": "tutorial",
+   "label": "Main Conference Full Paper Submission",
+   "type": "paper",
    "date": "2026-06-06",
    "time": null,
    "timezone": null,

@@ -1,18 +1,18 @@
 {
  "key": "aistats",
  "title": "AISTATS",
- "fetched_at": "2026-11-19T18:15:55Z",
+ "fetched_at": "2026-12-05T17:51:49Z",
  "urls": [
   "https://virtual.aistats.org/Conferences/2027/CallForPapers",
   "https://virtual.aistats.org/Conferences/2027/Dates",
   "https://virtual.aistats.org/Conferences/2027"
  ],
  "errors": [],
- "content_hash": "8b2a41a3d668c362",
+ "content_hash": "90af08ee51758f74",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 6861,
-  "output": 798
+  "input": 6891,
+  "output": 747
  },
  "found_dates": true,
  "year": 2027,
@@ -39,27 +39,11 @@
    "tentative": false
   },
   {
-   "label": "Workshop Submission Deadline",
+   "label": "Workshop submission deadline",
    "type": "workshop",
    "date": "2026-11-06",
    "time": "21:59",
    "timezone": "UTC",
-   "tentative": false
-  },
-  {
-   "label": "Review period begins",
-   "type": "other",
-   "date": "2026-10-15",
-   "time": null,
-   "timezone": null,
-   "tentative": false
-  },
-  {
-   "label": "Review Period Ends",
-   "type": "other",
-   "date": "2026-11-05",
-   "time": "23:59",
-   "timezone": "AoE",
    "tentative": false
   },
   {
@@ -71,16 +55,24 @@
    "tentative": false
   },
   {
+   "label": "The rebuttal deadline",
+   "type": "rebuttal_end",
+   "date": "2026-11-24",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
    "label": "Author–reviewer discussion period begins",
-   "type": "rebuttal_start",
-   "date": "2026-11-23",
+   "type": "other",
+   "date": "2026-11-24",
    "time": null,
    "timezone": null,
    "tentative": false
   },
   {
    "label": "Author–reviewer discussion period ends",
-   "type": "rebuttal_end",
+   "type": "other",
    "date": "2026-12-03",
    "time": null,
    "timezone": null,
@@ -103,6 +95,6 @@
    "tentative": false
   }
  ],
- "tracks_note": null,
+ "tracks_note": "Dates cover both the main Proceedings Track and the Journal-to-Conference track.",
  "follow_url": null
 }

@@ -1,16 +1,16 @@
 {
  "key": "cpal",
  "title": "CPAL",
- "fetched_at": "2026-11-15T16:40:18Z",
+ "fetched_at": "2026-12-05T17:47:15Z",
  "urls": [
   "https://cpal.cc/"
  ],
  "errors": [],
- "content_hash": "9eb86e8c971dbf88",
+ "content_hash": "0e45118952b37198",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 975,
-  "output": 265
+  "input": 1053,
+  "output": 411
  },
  "found_dates": true,
  "year": 2027,
@@ -23,7 +23,23 @@
   {
    "label": "Proceedings paper deadline",
    "type": "paper",
-   "date": "2026-12-05",
+   "date": "2026-12-12",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Tutorial proposals",
+   "type": "tutorial",
+   "date": "2026-12-15",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Rising Stars applications",
+   "type": "other",
+   "date": "2026-12-17",
    "time": "23:59",
    "timezone": "AoE",
    "tentative": false
@@ -37,6 +53,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates cover the Proceedings Track and the Recent Spotlight Track.",
+ "tracks_note": "Dates are reported for the Proceedings Track, Recent Spotlight Track, Tutorial Track, and Rising Stars Award.",
  "follow_url": null
 }
