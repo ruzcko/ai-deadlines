@@ -1,16 +1,16 @@
 {
  "key": "rss",
  "title": "RSS",
- "fetched_at": "2026-11-27T18:57:03Z",
+ "fetched_at": "2026-12-06T17:39:46Z",
  "urls": [
   "https://roboticsconference.org"
  ],
  "errors": [],
- "content_hash": "d5ae5914b1b86e63",
+ "content_hash": "cb8da8f5e78a06ab",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 826,
-  "output": 770
+  "input": 831,
+  "output": 768
  },
  "found_dates": true,
  "year": 2027,
@@ -38,7 +38,7 @@
   },
   {
    "label": "Decision Stage 1 (Reject or Invitation to Rebuttal)",
-   "type": "review_release",
+   "type": "notification",
    "date": "2027-02-05",
    "time": "23:59",
    "timezone": "AoE",
@@ -54,7 +54,7 @@
   },
   {
    "label": "Decision Stage 2 (Reject or Invitation to execute an Extension Charter)",
-   "type": "other",
+   "type": "notification",
    "date": "2027-02-26",
    "time": "23:59",
    "timezone": "AoE",

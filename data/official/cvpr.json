@@ -1,23 +1,23 @@
 {
  "key": "cvpr",
  "title": "CVPR",
- "fetched_at": "2026-11-27T18:59:59Z",
+ "fetched_at": "2026-12-06T17:40:46Z",
  "urls": [
   "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
   "https://cvpr.thecvf.com/Conferences/2027/Dates",
   "https://cvpr.thecvf.com/"
  ],
  "errors": [],
- "content_hash": "034e8134fdf36989",
+ "content_hash": "0a179c6aa64d8f92",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 2974,
-  "output": 703
+  "input": 3049,
+  "output": 621
  },
  "found_dates": true,
  "year": 2027,
  "city": "Seattle",
- "country": "United States",
+ "country": "USA",
  "venue": null,
  "conference_start": "2027-06-20",
  "conference_end": "2027-06-24",
@@ -32,7 +32,7 @@
   },
   {
    "label": "Paper Enrollment Deadline*",
-   "type": "abstract",
+   "type": "registration",
    "date": "2026-11-10",
    "time": null,
    "timezone": "AoE",
@@ -63,6 +63,14 @@
    "tentative": false
   },
   {
+   "label": "Tutorial Submission Deadline",
+   "type": "tutorial",
+   "date": "2027-01-12",
+   "time": "07:59",
+   "timezone": "UTC",
+   "tentative": false
+  },
+  {
    "label": "Reviews Released",
    "type": "review_release",
    "date": "2027-01-25",
@@ -71,7 +79,7 @@
    "tentative": false
   },
   {
-   "label": "Rebuttal Period",
+   "label": "Rebuttal Period (start)",
    "type": "rebuttal_start",
    "date": "2027-01-25",
    "time": null,
@@ -84,6 +92,14 @@
    "date": "2027-02-01",
    "time": null,
    "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Tutorial Submission Notifications",
+   "type": "tutorial",
+   "date": "2027-02-15",
+   "time": null,
+   "timezone": null,
    "tentative": false
   },
   {

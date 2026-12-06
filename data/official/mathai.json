@@ -1,21 +1,21 @@
 {
  "key": "mathai",
  "title": "MathAI",
- "fetched_at": "2026-11-27T19:09:15Z",
+ "fetched_at": "2026-12-06T17:43:26Z",
  "urls": [
   "https://mathai.club"
  ],
  "errors": [],
- "content_hash": "e8ab1071e790dadc",
+ "content_hash": "731de999b2567257",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 4912,
-  "output": 688
+  "input": 5120,
+  "output": 771
  },
  "found_dates": true,
  "year": 2027,
  "city": "Abu Dhabi",
- "country": "United Arab Emirates",
+ "country": "UAE",
  "venue": null,
  "conference_start": "2027-03-22",
  "conference_end": "2027-03-24",
@@ -24,8 +24,8 @@
    "label": "Submissions open on OpenReview",
    "type": "other",
    "date": "2026-11-01",
-   "time": null,
-   "timezone": null,
+   "time": "23:59",
+   "timezone": "Europe/London",
    "tentative": false
   },
   {
@@ -45,7 +45,7 @@
    "tentative": false
   },
   {
-   "label": "Reviews end",
+   "label": "Reviews",
    "type": "review_release",
    "date": "2027-02-20",
    "time": "23:59",
@@ -56,12 +56,12 @@
    "label": "Author responses start",
    "type": "rebuttal_start",
    "date": "2027-02-24",
-   "time": null,
-   "timezone": null,
+   "time": "23:59",
+   "timezone": "Europe/London",
    "tentative": false
   },
   {
-   "label": "Author responses end",
+   "label": "Author responses deadline",
    "type": "rebuttal_end",
    "date": "2027-03-03",
    "time": "23:59",
@@ -80,6 +80,14 @@
    "label": "Camera-ready papers",
    "type": "camera_ready",
    "date": "2027-03-20",
+   "time": "23:59",
+   "timezone": "Europe/London",
+   "tentative": false
+  },
+  {
+   "label": "Free registration deadline",
+   "type": "registration",
+   "date": "2026-12-20",
    "time": "23:59",
    "timezone": "Europe/London",
    "tentative": false

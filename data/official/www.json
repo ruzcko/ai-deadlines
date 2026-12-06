@@ -1,16 +1,16 @@
 {
  "key": "www",
  "title": "WWW",
- "fetched_at": "2026-11-27T19:07:59Z",
+ "fetched_at": "2026-12-06T17:42:29Z",
  "urls": [
   "https://www2027.thewebconf.org/"
  ],
  "errors": [],
- "content_hash": "e721ad43a498bcd9",
+ "content_hash": "db8428ae22f4c47a",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1219,
-  "output": 505
+  "input": 1247,
+  "output": 508
  },
  "found_dates": true,
  "year": 2027,
@@ -21,15 +21,7 @@
  "conference_end": "2027-05-14",
  "milestones": [
   {
-   "label": "Call for Workshop proposal deadline",
-   "type": "workshop",
-   "date": "2026-09-28",
-   "time": null,
-   "timezone": null,
-   "tentative": false
-  },
-  {
-   "label": "Tutorial proposal submission deadline (extended)",
+   "label": "Tutorial proposal submission deadline",
    "type": "tutorial",
    "date": "2026-10-19",
    "time": null,
@@ -37,7 +29,15 @@
    "tentative": false
   },
   {
-   "label": "Full paper abstract deadline",
+   "label": "Call for Workshop proposal submission deadline",
+   "type": "workshop",
+   "date": "2026-09-28",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "Full paper submissions Abstract deadline",
    "type": "abstract",
    "date": "2026-10-18",
    "time": null,
@@ -45,7 +45,7 @@
    "tentative": false
   },
   {
-   "label": "Full paper submission deadline",
+   "label": "Full paper submissions submission deadline",
    "type": "paper",
    "date": "2026-10-25",
    "time": null,
@@ -53,7 +53,7 @@
    "tentative": false
   },
   {
-   "label": "Short paper abstract deadline",
+   "label": "Short paper submissions Abstract deadline",
    "type": "abstract",
    "date": "2026-11-09",
    "time": null,
@@ -61,7 +61,7 @@
    "tentative": false
   },
   {
-   "label": "Short paper submission deadline",
+   "label": "Short paper submissions submission deadline",
    "type": "paper",
    "date": "2026-11-16",
    "time": null,
@@ -69,6 +69,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Includes deadlines for Full paper and Short paper submissions.",
+ "tracks_note": "Dates are listed for full and short paper submissions.",
  "follow_url": null
 }

@@ -1,18 +1,18 @@
 {
  "key": "neurips",
  "title": "NeurIPS",
- "fetched_at": "2026-12-05T17:49:21Z",
+ "fetched_at": "2026-12-06T17:48:08Z",
  "urls": [
   "https://neurips.cc/Conferences/2026/CallForPapers",
   "https://neurips.cc/Conferences/2026/Dates",
   "https://neurips.cc/"
  ],
  "errors": [],
- "content_hash": "03618da37744161a",
+ "content_hash": "abc9de2e2fadb65a",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 5885,
-  "output": 846
+  "input": 5887,
+  "output": 936
  },
  "found_dates": true,
  "year": 2026,
@@ -34,6 +34,30 @@
    "label": "Full Paper Submission Deadline",
    "type": "paper",
    "date": "2026-05-06",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Competition Submission Deadline",
+   "type": "other",
+   "date": "2026-05-15",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Workshop Application Deadline",
+   "type": "workshop",
+   "date": "2026-06-06",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Tutorial Submission Deadline",
+   "type": "tutorial",
+   "date": "2026-07-04",
    "time": null,
    "timezone": "AoE",
    "tentative": false
@@ -93,24 +117,8 @@
    "time": null,
    "timezone": "AoE",
    "tentative": false
-  },
-  {
-   "label": "Workshop Application Deadline",
-   "type": "workshop",
-   "date": "2026-06-06",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Tutorial Submission Deadline",
-   "type": "tutorial",
-   "date": "2026-07-04",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
   }
  ],
- "tracks_note": null,
+ "tracks_note": "Dates reported for the Main Conference Paper Submission track; satellite events are held in Atlanta and Paris (Dec 9-13).",
  "follow_url": null
 }
