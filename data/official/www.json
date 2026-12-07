@@ -1,16 +1,16 @@
 {
  "key": "www",
  "title": "WWW",
- "fetched_at": "2026-12-06T17:42:29Z",
+ "fetched_at": "2026-12-07T22:35:12Z",
  "urls": [
   "https://www2027.thewebconf.org/"
  ],
  "errors": [],
- "content_hash": "db8428ae22f4c47a",
+ "content_hash": "d64fb768f2b741a1",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1247,
-  "output": 508
+  "input": 1276,
+  "output": 517
  },
  "found_dates": true,
  "year": 2027,
@@ -69,6 +69,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates are listed for full and short paper submissions.",
+ "tracks_note": "Dates are provided for Full paper submissions, Short paper submissions, Workshop proposals, and Tutorial proposals.",
  "follow_url": null
 }

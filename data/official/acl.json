@@ -1,16 +1,16 @@
 {
  "key": "acl",
  "title": "ACL",
- "fetched_at": "2026-12-04T17:45:31Z",
+ "fetched_at": "2026-12-07T22:28:25Z",
  "urls": [
   "https://2027.aclweb.org"
  ],
  "errors": [],
- "content_hash": "b2474d7263334d7c",
+ "content_hash": "b35abafd5cbacf60",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 603,
-  "output": 181
+  "input": 710,
+  "output": 755
  },
  "found_dates": true,
  "year": 2027,
@@ -24,6 +24,70 @@
    "label": "ARR submission deadline",
    "type": "paper",
    "date": "2027-01-04",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Reviewer registration deadline",
+   "type": "other",
+   "date": "2027-01-06",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Author response period (start)",
+   "type": "rebuttal_start",
+   "date": "2027-02-14",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Author response period (end)",
+   "type": "rebuttal_end",
+   "date": "2027-02-18",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "ARR reviews & meta-reviews available",
+   "type": "review_release",
+   "date": "2027-03-09",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Commitment deadline",
+   "type": "paper",
+   "date": "2027-03-15",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Notification of acceptance",
+   "type": "notification",
+   "date": "2027-05-07",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Withdrawal deadline",
+   "type": "other",
+   "date": "2027-05-21",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Camera-ready deadline",
+   "type": "camera_ready",
+   "date": "2027-05-21",
    "time": "23:59",
    "timezone": "AoE",
    "tentative": false
