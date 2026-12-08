@@ -1,18 +1,18 @@
 {
  "key": "aistats",
  "title": "AISTATS",
- "fetched_at": "2026-12-05T17:51:49Z",
+ "fetched_at": "2026-12-08T21:09:25Z",
  "urls": [
   "https://virtual.aistats.org/Conferences/2027/CallForPapers",
   "https://virtual.aistats.org/Conferences/2027/Dates",
   "https://virtual.aistats.org/Conferences/2027"
  ],
  "errors": [],
- "content_hash": "90af08ee51758f74",
+ "content_hash": "9f2b0992a8b0b26f",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 6891,
-  "output": 747
+  "input": 6909,
+  "output": 657
  },
  "found_dates": true,
  "year": 2027,
@@ -23,7 +23,7 @@
  "conference_end": "2027-05-06",
  "milestones": [
   {
-   "label": "Abstract submission deadline",
+   "label": "Abstract Submission Deadline",
    "type": "abstract",
    "date": "2026-09-29",
    "time": "23:59",
@@ -31,7 +31,7 @@
    "tentative": false
   },
   {
-   "label": "Full paper submission deadline (including all supplementary material)",
+   "label": "Full Paper Submission Deadline (including all supplementary material)",
    "type": "paper",
    "date": "2026-10-06",
    "time": "23:59",
@@ -39,7 +39,7 @@
    "tentative": false
   },
   {
-   "label": "Workshop submission deadline",
+   "label": "Workshop Submission Deadline",
    "type": "workshop",
    "date": "2026-11-06",
    "time": "21:59",
@@ -47,7 +47,7 @@
    "tentative": false
   },
   {
-   "label": "Reviews and AI review released to authors; author rebuttal period begins",
+   "label": "Reviews Released",
    "type": "review_release",
    "date": "2026-11-16",
    "time": null,
@@ -55,24 +55,16 @@
    "tentative": false
   },
   {
-   "label": "The rebuttal deadline",
-   "type": "rebuttal_end",
-   "date": "2026-11-24",
-   "time": "23:59",
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Author–reviewer discussion period begins",
-   "type": "other",
+   "label": "Author Reviewer Discussion Period Begins",
+   "type": "rebuttal_start",
    "date": "2026-11-24",
    "time": null,
    "timezone": null,
    "tentative": false
   },
   {
-   "label": "Author–reviewer discussion period ends",
-   "type": "other",
+   "label": "Author Reviewer Discussion Period Ends",
+   "type": "rebuttal_end",
    "date": "2026-12-03",
    "time": null,
    "timezone": null,
@@ -87,7 +79,7 @@
    "tentative": false
   },
   {
-   "label": "Paper decision notifications",
+   "label": "Paper Decision Notifications",
    "type": "notification",
    "date": "2027-01-20",
    "time": null,
@@ -95,6 +87,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates cover both the main Proceedings Track and the Journal-to-Conference track.",
+ "tracks_note": null,
  "follow_url": null
 }

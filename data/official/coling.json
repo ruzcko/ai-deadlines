@@ -1,16 +1,16 @@
 {
  "key": "coling",
  "title": "COLING",
- "fetched_at": "2026-12-07T22:59:38Z",
+ "fetched_at": "2026-12-08T21:13:16Z",
  "urls": [
   "https://www.aclweb.org/portal/content/32nd-international-conference-computational-linguistics-coling-2027",
   "https://2027.coling-iccl.org/"
  ],
  "errors": [],
- "content_hash": "8236beb348dcabfe",
+ "content_hash": "9c33ca3e6bb23551",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1697,
+  "input": 1688,
   "output": 322
  },
  "found_dates": true,

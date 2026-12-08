@@ -1,16 +1,16 @@
 {
  "key": "ecir",
  "title": "ECIR",
- "fetched_at": "2026-12-04T17:59:45Z",
+ "fetched_at": "2026-12-08T21:08:42Z",
  "urls": [
   "https://www.ecir2027.co.uk/"
  ],
  "errors": [],
- "content_hash": "b188309c1dda36ec",
+ "content_hash": "e758748a05fe7962",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1453,
-  "output": 1399
+  "input": 1451,
+  "output": 1524
  },
  "found_dates": true,
  "year": 2027,
@@ -26,7 +26,7 @@
    "date": "2026-09-07",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Full paper abstract submission",
@@ -34,7 +34,7 @@
    "date": "2026-09-21",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Full paper submission",
@@ -42,7 +42,7 @@
    "date": "2026-10-05",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Short paper abstract paper submission",
@@ -50,7 +50,7 @@
    "date": "2026-10-05",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "IR for Good paper submission",
@@ -58,7 +58,7 @@
    "date": "2026-10-05",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Reproducibility abstract submission",
@@ -66,7 +66,7 @@
    "date": "2026-10-12",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Short paper submission",
@@ -74,7 +74,7 @@
    "date": "2026-10-12",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Workshop proposal notifications",
@@ -82,7 +82,7 @@
    "date": "2026-10-19",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Reproducibility paper submission",
@@ -90,7 +90,7 @@
    "date": "2026-10-19",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Demo submission",
@@ -98,7 +98,7 @@
    "date": "2026-11-02",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Doctoral Consortium abstract submission",
@@ -106,7 +106,7 @@
    "date": "2026-11-02",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Resource paper submission",
@@ -114,7 +114,7 @@
    "date": "2026-11-02",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Doctoral Consortium paper submission",
@@ -122,7 +122,7 @@
    "date": "2026-11-09",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Industry Day submission",
@@ -130,7 +130,7 @@
    "date": "2026-11-09",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Tutorial proposals",
@@ -138,15 +138,23 @@
    "date": "2026-11-09",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
-   "label": "Notifications: Full & Short papers, Demo, Reproducibility, IR for Good, Tutorials, Doctoral Consortium, Resource, Industry Day",
+   "label": "Notifications: Full & Short papers, Demo, Reproducibility, IR for Good, Tutorials, Doctoral Consortium, Resource",
    "type": "notification",
    "date": "2026-12-07",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
+  },
+  {
+   "label": "Notifications: Industry Day",
+   "type": "notification",
+   "date": "2026-12-14",
+   "time": null,
+   "timezone": null,
+   "tentative": true
   },
   {
    "label": "Early registration deadline",
@@ -154,7 +162,7 @@
    "date": "2026-12-21",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Tutorial Camera Ready Deadline",
@@ -162,7 +170,15 @@
    "date": "2027-01-10",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
+  },
+  {
+   "label": "All Camera Ready Deadline",
+   "type": "camera_ready",
+   "date": "2027-01-10",
+   "time": null,
+   "timezone": null,
+   "tentative": true
   },
   {
    "label": "Author registration deadline",
@@ -170,7 +186,7 @@
    "date": "2027-01-17",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   },
   {
    "label": "Regular registration deadline",
@@ -178,7 +194,7 @@
    "date": "2027-02-04",
    "time": null,
    "timezone": null,
-   "tentative": false
+   "tentative": true
   }
  ],
  "tracks_note": null,

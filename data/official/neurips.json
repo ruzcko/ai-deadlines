@@ -1,18 +1,18 @@
 {
  "key": "neurips",
  "title": "NeurIPS",
- "fetched_at": "2026-12-06T17:48:08Z",
+ "fetched_at": "2026-12-08T21:11:55Z",
  "urls": [
   "https://neurips.cc/Conferences/2026/CallForPapers",
   "https://neurips.cc/Conferences/2026/Dates",
   "https://neurips.cc/"
  ],
  "errors": [],
- "content_hash": "abc9de2e2fadb65a",
+ "content_hash": "6308ae2fdae2ca38",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 5887,
-  "output": 936
+  "input": 5890,
+  "output": 846
  },
  "found_dates": true,
  "year": 2026,
@@ -34,14 +34,6 @@
    "label": "Full Paper Submission Deadline",
    "type": "paper",
    "date": "2026-05-06",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Competition Submission Deadline",
-   "type": "other",
-   "date": "2026-05-15",
    "time": null,
    "timezone": "AoE",
    "tentative": false
@@ -87,19 +79,19 @@
    "tentative": false
   },
   {
-   "label": "Paper Author Notifications",
-   "type": "notification",
-   "date": "2026-09-24",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
    "label": "Registration Open",
    "type": "registration",
    "date": "2026-09-03",
    "time": "13:00",
    "timezone": "UTC",
+   "tentative": false
+  },
+  {
+   "label": "Paper Author Notifications",
+   "type": "notification",
+   "date": "2026-09-24",
+   "time": null,
+   "timezone": "AoE",
    "tentative": false
   },
   {
@@ -119,6 +111,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates reported for the Main Conference Paper Submission track; satellite events are held in Atlanta and Paris (Dec 9-13).",
+ "tracks_note": null,
  "follow_url": null
 }
