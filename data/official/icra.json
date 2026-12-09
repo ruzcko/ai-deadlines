@@ -1,13 +1,13 @@
 {
  "key": "icra",
  "title": "ICRA",
- "fetched_at": "2026-12-08T21:10:11Z",
+ "fetched_at": "2026-12-09T23:53:50Z",
  "urls": [
   "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
   "https://2027.ieee-icra.org/"
  ],
  "errors": [],
- "content_hash": "7e07f1c9f7a9a93f",
+ "content_hash": "f150720719cc2893",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 4026,
@@ -30,7 +30,7 @@
    "tentative": false
   },
   {
-   "label": "Submission of accompanying videos (window 1)",
+   "label": "Submission of accompanying videos (window 1 close)",
    "type": "supplementary",
    "date": "2026-09-09",
    "time": null,
@@ -38,11 +38,19 @@
    "tentative": false
   },
   {
-   "label": "Submission of accompanying videos (window 2)",
+   "label": "Submission of accompanying videos (window 2 close)",
    "type": "supplementary",
    "date": "2026-09-22",
    "time": "23:59",
    "timezone": "PST",
+   "tentative": false
+  },
+  {
+   "label": "Deadline for transfer of journal papers to ICRA 2027",
+   "type": "paper",
+   "date": "2026-12-31",
+   "time": null,
+   "timezone": null,
    "tentative": false
   },
   {
@@ -55,7 +63,7 @@
   },
   {
    "label": "Paperplaza opens for final submission",
-   "type": "camera_ready",
+   "type": "other",
    "date": "2027-02-06",
    "time": null,
    "timezone": null,
@@ -81,14 +89,6 @@
    "label": "Standard Registration deadline",
    "type": "registration",
    "date": "2027-05-14",
-   "time": null,
-   "timezone": null,
-   "tentative": false
-  },
-  {
-   "label": "Deadline for transfer of journal papers to ICRA 2027",
-   "type": "other",
-   "date": "2026-12-31",
    "time": null,
    "timezone": null,
    "tentative": false

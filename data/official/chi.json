@@ -1,22 +1,22 @@
 {
  "key": "chi",
  "title": "CHI",
- "fetched_at": "2026-12-08T21:14:42Z",
+ "fetched_at": "2026-12-09T23:54:52Z",
  "urls": [
   "https://chi2027.acm.org/authors/papers/",
   "https://chi2027.acm.org/"
  ],
  "errors": [],
- "content_hash": "c26cb8d9bf22829e",
+ "content_hash": "c57683a87fbd97ce",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 4917,
-  "output": 843
+  "output": 938
  },
  "found_dates": true,
  "year": 2027,
  "city": "Pittsburgh",
- "country": "United States",
+ "country": "USA",
  "venue": "David L. Lawrence Convention Center",
  "conference_start": "2027-05-10",
  "conference_end": "2027-05-14",
@@ -38,9 +38,25 @@
    "tentative": false
   },
   {
+   "label": "Workshops Organizer Submission Due",
+   "type": "workshop",
+   "date": "2026-10-01",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
    "label": "Reviews released",
    "type": "review_release",
    "date": "2026-11-05",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Workshops Notification",
+   "type": "workshop",
+   "date": "2026-11-19",
    "time": null,
    "timezone": "AoE",
    "tentative": false
@@ -70,7 +86,7 @@
    "tentative": false
   },
   {
-   "label": "TAPS submission deadline",
+   "label": "TAPS submission deadline (Author must upload their final paper source to TAPS for processing)",
    "type": "camera_ready",
    "date": "2027-01-14",
    "time": null,
@@ -78,7 +94,7 @@
    "tentative": false
   },
   {
-   "label": "Publication-Ready deadline",
+   "label": "Publication-Ready deadline (Authors upload final TAPS-approved version to PCS, including supplemental materials and optional video previews)",
    "type": "camera_ready",
    "date": "2027-02-18",
    "time": null,
@@ -97,14 +113,6 @@
    "label": "Video presentation deadline",
    "type": "other",
    "date": "2027-03-04",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Workshops Organizer Submission Due",
-   "type": "workshop",
-   "date": "2026-10-01",
    "time": null,
    "timezone": "AoE",
    "tentative": false

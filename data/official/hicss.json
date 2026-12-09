@@ -1,16 +1,16 @@
 {
  "key": "hicss",
  "title": "HICSS",
- "fetched_at": "2026-12-04T18:07:40Z",
+ "fetched_at": "2026-12-09T23:53:23Z",
  "urls": [
   "https://hicss.hawaii.edu/"
  ],
  "errors": [],
- "content_hash": "69473f2ab3e5e4a6",
+ "content_hash": "f3bbede95e270373",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 992,
-  "output": 346
+  "input": 1012,
+  "output": 343
  },
  "found_dates": true,
  "year": 2027,
@@ -22,7 +22,7 @@
  "milestones": [
   {
    "label": "Deadline for proposal",
-   "type": "paper",
+   "type": "other",
    "date": "2026-12-01",
    "time": "23:59",
    "timezone": "HST",
@@ -38,13 +38,13 @@
   },
   {
    "label": "Deadline for slides for your talk, if your proposal is accepted",
-   "type": "camera_ready",
+   "type": "other",
    "date": "2026-12-30",
    "time": "23:59",
    "timezone": "HST",
    "tentative": false
   }
  ],
- "tracks_note": "Dates are for the Digital and Social Media Track's Ignite presentation session.",
+ "tracks_note": "Milestones listed are for Ignite Talks in the Digital and Social Media Track.",
  "follow_url": null
 }
