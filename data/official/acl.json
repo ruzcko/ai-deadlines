@@ -1,15 +1,15 @@
 {
  "key": "acl",
  "title": "ACL",
- "fetched_at": "2026-12-07T22:28:25Z",
+ "fetched_at": "2026-12-11T02:21:12Z",
  "urls": [
   "https://2027.aclweb.org"
  ],
  "errors": [],
- "content_hash": "b35abafd5cbacf60",
+ "content_hash": "c6c530796961d1bb",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 710,
+  "input": 736,
   "output": 755
  },
  "found_dates": true,

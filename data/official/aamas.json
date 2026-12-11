@@ -1,16 +1,16 @@
 {
  "key": "aamas",
  "title": "AAMAS",
- "fetched_at": "2026-12-05T17:56:11Z",
+ "fetched_at": "2026-12-11T02:20:47Z",
  "urls": [
   "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
  ],
  "errors": [],
- "content_hash": "eeb7d768da28be68",
+ "content_hash": "ac834febf1d1890e",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1202,
-  "output": 716
+  "input": 1210,
+  "output": 720
  },
  "found_dates": true,
  "year": 2027,
@@ -29,7 +29,7 @@
    "tentative": true
   },
   {
-   "label": "Abstract Deadline",
+   "label": "Main Track: Abstract Deadline",
    "type": "abstract",
    "date": "2026-10-01",
    "time": null,
@@ -37,7 +37,7 @@
    "tentative": false
   },
   {
-   "label": "Paper Deadline",
+   "label": "Main Track: Paper Deadline",
    "type": "paper",
    "date": "2026-10-08",
    "time": null,
@@ -45,7 +45,7 @@
    "tentative": false
   },
   {
-   "label": "Rebuttal Period start",
+   "label": "Main Track: Rebuttal Period start",
    "type": "rebuttal_start",
    "date": "2026-11-20",
    "time": null,
@@ -53,7 +53,7 @@
    "tentative": false
   },
   {
-   "label": "Rebuttal Period end",
+   "label": "Main Track: Rebuttal Period end",
    "type": "rebuttal_end",
    "date": "2026-11-24",
    "time": null,
@@ -61,7 +61,7 @@
    "tentative": false
   },
   {
-   "label": "Notification",
+   "label": "Main Track: Notification",
    "type": "notification",
    "date": "2026-12-21",
    "time": null,
@@ -69,7 +69,7 @@
    "tentative": false
   },
   {
-   "label": "Camera-Ready Deadline",
+   "label": "Main Track: Camera-Ready Deadline",
    "type": "camera_ready",
    "date": "2027-01-25",
    "time": null,
@@ -77,7 +77,7 @@
    "tentative": false
   },
   {
-   "label": "Workshops Proposal Deadline",
+   "label": "Workshops: Proposal Deadline",
    "type": "workshop",
    "date": "2026-10-29",
    "time": null,
@@ -85,7 +85,7 @@
    "tentative": false
   },
   {
-   "label": "Tutorials Proposal Deadline",
+   "label": "Tutorials: Proposal Deadline",
    "type": "tutorial",
    "date": "2026-12-10",
    "time": null,
@@ -93,6 +93,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates are reported for the Main Track; additional tracks listed include Blue Sky Ideas, AAAI Fast Track, Demonstrations, Competition Proposals, and Doctoral Consortium.",
+ "tracks_note": "Dates are reported for the Main Track, alongside workshop and tutorial proposal deadlines.",
  "follow_url": null
 }
