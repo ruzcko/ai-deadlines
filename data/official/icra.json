@@ -1,13 +1,13 @@
 {
  "key": "icra",
  "title": "ICRA",
- "fetched_at": "2026-12-09T23:53:50Z",
+ "fetched_at": "2026-12-12T02:08:46Z",
  "urls": [
   "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
   "https://2027.ieee-icra.org/"
  ],
  "errors": [],
- "content_hash": "f150720719cc2893",
+ "content_hash": "4b47685464458520",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 4026,
@@ -30,7 +30,7 @@
    "tentative": false
   },
   {
-   "label": "Submission of accompanying videos (window 1 close)",
+   "label": "Submission of accompanying videos (Window 1)",
    "type": "supplementary",
    "date": "2026-09-09",
    "time": null,
@@ -38,7 +38,7 @@
    "tentative": false
   },
   {
-   "label": "Submission of accompanying videos (window 2 close)",
+   "label": "Submission of accompanying videos (Window 2)",
    "type": "supplementary",
    "date": "2026-09-22",
    "time": "23:59",
@@ -63,7 +63,7 @@
   },
   {
    "label": "Paperplaza opens for final submission",
-   "type": "other",
+   "type": "camera_ready",
    "date": "2027-02-06",
    "time": null,
    "timezone": null,

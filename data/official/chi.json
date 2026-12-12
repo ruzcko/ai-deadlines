@@ -1,17 +1,17 @@
 {
  "key": "chi",
  "title": "CHI",
- "fetched_at": "2026-12-11T02:23:36Z",
+ "fetched_at": "2026-12-12T02:10:07Z",
  "urls": [
   "https://chi2027.acm.org/authors/papers/",
   "https://chi2027.acm.org/"
  ],
  "errors": [],
- "content_hash": "69c668d043622221",
+ "content_hash": "13a5305cd3bb3532",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 4917,
-  "output": 838
+  "output": 938
  },
  "found_dates": true,
  "year": 2027,
@@ -21,6 +21,14 @@
  "conference_start": "2027-05-10",
  "conference_end": "2027-05-14",
  "milestones": [
+  {
+   "label": "Submission site open",
+   "type": "other",
+   "date": "2026-08-13",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
   {
    "label": "Paper submission deadline, including videos and supplementary materials",
    "type": "paper",
@@ -47,7 +55,7 @@
   },
   {
    "label": "Workshops Notification",
-   "type": "notification",
+   "type": "workshop",
    "date": "2026-11-19",
    "time": null,
    "timezone": "AoE",
@@ -55,7 +63,7 @@
   },
   {
    "label": "Resubmission deadline",
-   "type": "paper",
+   "type": "rebuttal_end",
    "date": "2026-12-03",
    "time": null,
    "timezone": "AoE",
@@ -78,7 +86,7 @@
    "tentative": false
   },
   {
-   "label": "TAPS submission deadline",
+   "label": "TAPS submission deadline (Author must upload their final paper source to TAPS for processing)",
    "type": "camera_ready",
    "date": "2027-01-14",
    "time": null,
@@ -86,7 +94,7 @@
    "tentative": false
   },
   {
-   "label": "Publication-Ready deadline",
+   "label": "Publication-Ready deadline (Authors upload final TAPS-approved version to PCS, including supplemental materials and optional video previews)",
    "type": "camera_ready",
    "date": "2027-02-18",
    "time": null,

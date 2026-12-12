@@ -1,17 +1,17 @@
 {
  "key": "kdd",
  "title": "KDD",
- "fetched_at": "2026-10-18T13:00:44Z",
+ "fetched_at": "2026-12-12T02:07:42Z",
  "urls": [
   "https://kdd2027.kdd.org/ai4sciences-track-call-for-papers",
   "https://kdd2027.kdd.org"
  ],
  "errors": [],
- "content_hash": "befa4f5963be99e4",
+ "content_hash": "acc61dd6070ba10a",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 4709,
-  "output": 464
+  "input": 8690,
+  "output": 934
  },
  "found_dates": true,
  "year": 2027,
@@ -22,23 +22,71 @@
  "conference_end": "2027-08-05",
  "milestones": [
   {
-   "label": "Abstract Deadline",
+   "label": "Second Cycle Abstract Deadline",
+   "type": "abstract",
+   "date": "2027-01-18",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Second Cycle Paper Deadline",
+   "type": "paper",
+   "date": "2027-01-25",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Second Cycle Author Rebuttal Period start",
+   "type": "rebuttal_start",
+   "date": "2027-03-22",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Second Cycle Author Rebuttal Period end",
+   "type": "rebuttal_end",
+   "date": "2027-04-04",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Second Cycle Notification",
+   "type": "notification",
+   "date": "2027-05-03",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Second Cycle Camera-ready",
+   "type": "camera_ready",
+   "date": "2027-05-17",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "First Cycle Abstract Deadline",
    "type": "abstract",
    "date": "2026-07-19",
-   "time": null,
+   "time": "23:59",
    "timezone": "AoE",
    "tentative": false
   },
   {
-   "label": "Paper Deadline",
+   "label": "First Cycle Paper Deadline",
    "type": "paper",
    "date": "2026-07-26",
-   "time": null,
+   "time": "23:59",
    "timezone": "AoE",
    "tentative": false
   },
   {
-   "label": "Author Rebuttal Period (start)",
+   "label": "First Cycle Author Rebuttal Period start",
    "type": "rebuttal_start",
    "date": "2026-09-29",
    "time": null,
@@ -46,15 +94,15 @@
    "tentative": false
   },
   {
-   "label": "Author Rebuttal Period (end)",
+   "label": "First Cycle Author Rebuttal Period end",
    "type": "rebuttal_end",
    "date": "2026-10-13",
-   "time": null,
+   "time": "23:59",
    "timezone": "AoE",
    "tentative": false
   },
   {
-   "label": "Notification",
+   "label": "First Cycle Notification",
    "type": "notification",
    "date": "2026-11-14",
    "time": null,
@@ -62,6 +110,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates correspond to Cycle 1 for the AI for Sciences Track.",
+ "tracks_note": "Dates are for the AI for Sciences Track across both First Cycle (July 2026) and Second Cycle (January 2027).",
  "follow_url": null
 }

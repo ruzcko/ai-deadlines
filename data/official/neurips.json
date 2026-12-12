@@ -1,18 +1,18 @@
 {
  "key": "neurips",
  "title": "NeurIPS",
- "fetched_at": "2026-12-09T23:54:15Z",
+ "fetched_at": "2026-12-12T02:09:09Z",
  "urls": [
   "https://neurips.cc/Conferences/2026/CallForPapers",
   "https://neurips.cc/Conferences/2026/Dates",
   "https://neurips.cc/"
  ],
  "errors": [],
- "content_hash": "8d359cfe66ee3dee",
+ "content_hash": "bfaa01bfe5f93563",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 5893,
-  "output": 846
+  "input": 5892,
+  "output": 805
  },
  "found_dates": true,
  "year": 2026,
@@ -79,14 +79,6 @@
    "tentative": false
   },
   {
-   "label": "Registration Open",
-   "type": "registration",
-   "date": "2026-09-03",
-   "time": "13:00",
-   "timezone": "UTC",
-   "tentative": false
-  },
-  {
    "label": "Paper Author Notifications",
    "type": "notification",
    "date": "2026-09-24",
@@ -111,6 +103,6 @@
    "tentative": false
   }
  ],
- "tracks_note": null,
+ "tracks_note": "Dates shown are for the Main Conference Paper Submission; satellite locations take place in Atlanta and Paris (Dec 9-13).",
  "follow_url": null
 }

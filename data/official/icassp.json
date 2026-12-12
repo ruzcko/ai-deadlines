@@ -1,18 +1,18 @@
 {
  "key": "icassp",
  "title": "ICASSP",
- "fetched_at": "2026-12-05T17:48:11Z",
+ "fetched_at": "2026-12-12T02:08:14Z",
  "urls": [
   "https://2027.ieeeicassp.org/call-for-papers/",
   "https://2027.ieeeicassp.org/important-dates/",
   "https://2027.ieeeicassp.org"
  ],
  "errors": [],
- "content_hash": "17d0326f42fcd367",
+ "content_hash": "b6364893c613f89b",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 2471,
-  "output": 678
+  "output": 405
  },
  "found_dates": true,
  "year": 2027,
@@ -48,7 +48,7 @@
   },
   {
    "label": "Published Journal Papers and Letters Due",
-   "type": "paper",
+   "type": "other",
    "date": "2027-01-06",
    "time": null,
    "timezone": null,
