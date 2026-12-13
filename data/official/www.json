@@ -1,16 +1,16 @@
 {
  "key": "www",
  "title": "WWW",
- "fetched_at": "2026-12-07T22:35:12Z",
+ "fetched_at": "2026-12-13T00:53:02Z",
  "urls": [
   "https://www2027.thewebconf.org/"
  ],
  "errors": [],
- "content_hash": "d64fb768f2b741a1",
+ "content_hash": "65cb9e18a2c36078",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1276,
-  "output": 517
+  "input": 1308,
+  "output": 503
  },
  "found_dates": true,
  "year": 2027,
@@ -21,6 +21,14 @@
  "conference_end": "2027-05-14",
  "milestones": [
   {
+   "label": "Workshop proposal submission deadline",
+   "type": "workshop",
+   "date": "2026-09-28",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
    "label": "Tutorial proposal submission deadline",
    "type": "tutorial",
    "date": "2026-10-19",
@@ -29,15 +37,7 @@
    "tentative": false
   },
   {
-   "label": "Call for Workshop proposal submission deadline",
-   "type": "workshop",
-   "date": "2026-09-28",
-   "time": null,
-   "timezone": null,
-   "tentative": false
-  },
-  {
-   "label": "Full paper submissions Abstract deadline",
+   "label": "Full paper abstract deadline",
    "type": "abstract",
    "date": "2026-10-18",
    "time": null,
@@ -45,7 +45,7 @@
    "tentative": false
   },
   {
-   "label": "Full paper submissions submission deadline",
+   "label": "Full paper submission deadline",
    "type": "paper",
    "date": "2026-10-25",
    "time": null,
@@ -53,7 +53,7 @@
    "tentative": false
   },
   {
-   "label": "Short paper submissions Abstract deadline",
+   "label": "Short paper abstract deadline",
    "type": "abstract",
    "date": "2026-11-09",
    "time": null,
@@ -61,7 +61,7 @@
    "tentative": false
   },
   {
-   "label": "Short paper submissions submission deadline",
+   "label": "Short paper submission deadline",
    "type": "paper",
    "date": "2026-11-16",
    "time": null,
@@ -69,6 +69,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates are provided for Full paper submissions, Short paper submissions, Workshop proposals, and Tutorial proposals.",
+ "tracks_note": "Includes deadlines for full paper submissions and short paper submissions.",
  "follow_url": null
 }

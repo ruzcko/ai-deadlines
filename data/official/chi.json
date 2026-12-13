@@ -1,17 +1,17 @@
 {
  "key": "chi",
  "title": "CHI",
- "fetched_at": "2026-12-12T02:10:07Z",
+ "fetched_at": "2026-12-13T00:55:11Z",
  "urls": [
   "https://chi2027.acm.org/authors/papers/",
   "https://chi2027.acm.org/"
  ],
  "errors": [],
- "content_hash": "13a5305cd3bb3532",
+ "content_hash": "f61a641efd29f7ec",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 4917,
-  "output": 938
+  "output": 942
  },
  "found_dates": true,
  "year": 2027,
@@ -22,25 +22,9 @@
  "conference_end": "2027-05-14",
  "milestones": [
   {
-   "label": "Submission site open",
-   "type": "other",
-   "date": "2026-08-13",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
    "label": "Paper submission deadline, including videos and supplementary materials",
    "type": "paper",
    "date": "2026-09-10",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Workshops Organizer Submission Due",
-   "type": "workshop",
-   "date": "2026-10-01",
    "time": null,
    "timezone": "AoE",
    "tentative": false
@@ -54,9 +38,9 @@
    "tentative": false
   },
   {
-   "label": "Workshops Notification",
-   "type": "workshop",
-   "date": "2026-11-19",
+   "label": "Revise papers",
+   "type": "rebuttal_start",
+   "date": "2026-11-05",
    "time": null,
    "timezone": "AoE",
    "tentative": false
@@ -113,6 +97,22 @@
    "label": "Video presentation deadline",
    "type": "other",
    "date": "2027-03-04",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Workshops Organizer Submission Due",
+   "type": "workshop",
+   "date": "2026-10-01",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Workshops Notification",
+   "type": "workshop",
+   "date": "2026-11-19",
    "time": null,
    "timezone": "AoE",
    "tentative": false
