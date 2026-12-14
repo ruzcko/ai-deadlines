@@ -1,26 +1,26 @@
 {
  "key": "neurips",
  "title": "NeurIPS",
- "fetched_at": "2026-12-12T02:09:09Z",
+ "fetched_at": "2026-12-14T00:32:08Z",
  "urls": [
   "https://neurips.cc/Conferences/2026/CallForPapers",
   "https://neurips.cc/Conferences/2026/Dates",
   "https://neurips.cc/"
  ],
  "errors": [],
- "content_hash": "bfaa01bfe5f93563",
+ "content_hash": "22ecb1353cf81360",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 5892,
-  "output": 805
+  "input": 5894,
+  "output": 993
  },
  "found_dates": true,
  "year": 2026,
  "city": "Sydney",
- "country": "Australia",
+ "country": null,
  "venue": null,
  "conference_start": "2026-12-06",
- "conference_end": "2026-12-12",
+ "conference_end": "2026-12-13",
  "milestones": [
   {
    "label": "Paper Abstract Submission Deadline",
@@ -55,6 +55,14 @@
    "tentative": false
   },
   {
+   "label": "Workshop Acceptance Notifications",
+   "type": "workshop",
+   "date": "2026-07-11",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
    "label": "Reviews Released to Authors",
    "type": "review_release",
    "date": "2026-07-22",
@@ -76,6 +84,22 @@
    "date": "2026-08-03",
    "time": null,
    "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Tutorial Decision Notification",
+   "type": "tutorial",
+   "date": "2026-08-07",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Registration Open",
+   "type": "registration",
+   "date": "2026-09-03",
+   "time": "13:00",
+   "timezone": "UTC",
    "tentative": false
   },
   {
@@ -103,6 +127,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates shown are for the Main Conference Paper Submission; satellite locations take place in Atlanta and Paris (Dec 9-13).",
+ "tracks_note": "Dates are for the Main Conference Paper Submission track; satellite meetings take place in Atlanta and Paris alongside Sydney.",
  "follow_url": null
 }
