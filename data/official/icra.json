@@ -1,17 +1,17 @@
 {
  "key": "icra",
  "title": "ICRA",
- "fetched_at": "2026-12-12T02:08:46Z",
+ "fetched_at": "2026-12-15T06:15:17Z",
  "urls": [
   "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
   "https://2027.ieee-icra.org/"
  ],
  "errors": [],
- "content_hash": "4b47685464458520",
+ "content_hash": "a782914015bff381",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 4026,
-  "output": 718
+  "output": 720
  },
  "found_dates": true,
  "year": 2027,
@@ -30,7 +30,7 @@
    "tentative": false
   },
   {
-   "label": "Submission of accompanying videos (Window 1)",
+   "label": "Submission of accompanying videos (window 1 end)",
    "type": "supplementary",
    "date": "2026-09-09",
    "time": null,
@@ -38,7 +38,7 @@
    "tentative": false
   },
   {
-   "label": "Submission of accompanying videos (Window 2)",
+   "label": "Submission of accompanying videos (window 2 end)",
    "type": "supplementary",
    "date": "2026-09-22",
    "time": "23:59",

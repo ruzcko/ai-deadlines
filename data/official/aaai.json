@@ -1,18 +1,18 @@
 {
  "key": "aaai",
  "title": "AAAI",
- "fetched_at": "2026-12-11T02:20:04Z",
+ "fetched_at": "2026-12-15T06:14:05Z",
  "urls": [
   "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
   "https://aaai.org/conference/aaai/aaai-27/submission-instructions",
   "https://aaai.org/conference/aaai/aaai-27/"
  ],
  "errors": [],
- "content_hash": "d7bdde723d5d5f15",
+ "content_hash": "0c24648a15522a7d",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 9629,
-  "output": 825
+  "input": 9638,
+  "output": 837
  },
  "found_dates": true,
  "year": 2027,
@@ -103,6 +103,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates are for the Main Technical Track timetable.",
+ "tracks_note": "Dates are for the Main Technical Track; deadlines are track-specific and special tracks may follow separate schedules.",
  "follow_url": null
 }

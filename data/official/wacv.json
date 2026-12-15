@@ -1,17 +1,17 @@
 {
  "key": "wacv",
  "title": "WACV",
- "fetched_at": "2026-12-14T00:29:56Z",
+ "fetched_at": "2026-12-15T06:15:55Z",
  "urls": [
   "https://wacv.thecvf.com/Conferences/2027/CallForPapers",
   "https://wacv.thecvf.com/Conferences/2027/Dates",
   "https://wacv.thecvf.com/"
  ],
  "errors": [],
- "content_hash": "01f0b1ade33e2dbb",
+ "content_hash": "f99078593a37f827",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 2693,
+  "input": 2695,
   "output": 1034
  },
  "found_dates": true,
@@ -22,6 +22,14 @@
  "conference_start": "2027-01-04",
  "conference_end": "2027-01-08",
  "milestones": [
+  {
+   "label": "Early Registration Deadline",
+   "type": "registration",
+   "date": "2026-11-08",
+   "time": "04:59",
+   "timezone": "UTC",
+   "tentative": false
+  },
   {
    "label": "Round 1 Paper Registration Deadline",
    "type": "abstract",
@@ -47,14 +55,6 @@
    "tentative": false
   },
   {
-   "label": "Workshop Proposal Deadline",
-   "type": "workshop",
-   "date": "2026-08-08",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
    "label": "Round 1 Reviews and Decisions To Authors",
    "type": "review_release",
    "date": "2026-08-09",
@@ -71,16 +71,16 @@
    "tentative": false
   },
   {
-   "label": "Round 1 Rebuttal and Revision Submission",
-   "type": "rebuttal_end",
+   "label": "Round 2 Paper Submissions",
+   "type": "paper",
    "date": "2026-08-28",
    "time": null,
    "timezone": "AoE",
    "tentative": false
   },
   {
-   "label": "Round 2 Paper Submissions",
-   "type": "paper",
+   "label": "Round 1 Rebuttal and Revision Submission",
+   "type": "rebuttal_end",
    "date": "2026-08-28",
    "time": null,
    "timezone": "AoE",
@@ -95,7 +95,7 @@
    "tentative": false
   },
   {
-   "label": "Round 2 Reviews and Final Decisions to Authors",
+   "label": "Round 1 Final Decisions Released to Authors",
    "type": "notification",
    "date": "2026-10-14",
    "time": null,
@@ -103,7 +103,7 @@
    "tentative": false
   },
   {
-   "label": "Round 1 Final Decisions Released to Authors",
+   "label": "Round 2 Reviews and Final Decisions to Authors",
    "type": "notification",
    "date": "2026-10-14",
    "time": null,
@@ -119,14 +119,14 @@
    "tentative": false
   },
   {
-   "label": "Early Registration Deadline",
-   "type": "registration",
-   "date": "2026-11-08",
-   "time": "04:59",
-   "timezone": "UTC",
+   "label": "Workshop Proposal Deadline",
+   "type": "workshop",
+   "date": "2026-08-08",
+   "time": null,
+   "timezone": "AoE",
    "tentative": false
   }
  ],
- "tracks_note": "WACV 2027 operates in two submission rounds (Round 1 and Round 2) for the Applications, Algorithms, and Evaluations & Datasets tracks.",
+ "tracks_note": "WACV 2027 operates in two submission cycles (Round 1 and Round 2) across the Applications, Algorithms, and Evaluations & Datasets tracks.",
  "follow_url": null
 }
