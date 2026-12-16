@@ -1,16 +1,16 @@
 {
  "key": "mathai",
  "title": "MathAI",
- "fetched_at": "2026-12-16T04:09:09Z",
+ "fetched_at": "2026-12-16T19:37:50Z",
  "urls": [
   "https://mathai.club"
  ],
  "errors": [],
- "content_hash": "bd8d95b1bb2c92b0",
+ "content_hash": "96e062ec0d33843f",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 5120,
-  "output": 739
+  "input": 5357,
+  "output": 762
  },
  "found_dates": true,
  "year": 2027,
@@ -56,24 +56,24 @@
    "label": "Reviews",
    "type": "review_release",
    "date": "2027-02-20",
-   "time": null,
-   "timezone": null,
+   "time": "23:59",
+   "timezone": "Europe/London",
    "tentative": false
   },
   {
-   "label": "author responses start",
+   "label": "Author responses start",
    "type": "rebuttal_start",
    "date": "2027-02-24",
-   "time": null,
-   "timezone": null,
+   "time": "23:59",
+   "timezone": "Europe/London",
    "tentative": false
   },
   {
-   "label": "author responses end",
+   "label": "Author responses end",
    "type": "rebuttal_end",
    "date": "2027-03-03",
-   "time": null,
-   "timezone": null,
+   "time": "23:59",
+   "timezone": "Europe/London",
    "tentative": false
   },
   {
@@ -85,7 +85,7 @@
    "tentative": false
   },
   {
-   "label": "camera-ready papers by",
+   "label": "Camera-ready papers",
    "type": "camera_ready",
    "date": "2027-03-20",
    "time": "23:59",

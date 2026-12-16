@@ -1,25 +1,50 @@
 {
  "key": "conll",
  "title": "CoNLL",
- "fetched_at": "2026-10-15T14:05:12Z",
+ "fetched_at": "2026-12-16T19:16:40Z",
  "urls": [
   "https://conll.org/"
  ],
  "errors": [],
- "content_hash": "caf6a31fc6b62dd8",
+ "content_hash": "8b412259667c50b9",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 2959,
-  "output": 110
+  "input": 1063,
+  "output": 330
  },
- "found_dates": false,
- "year": 2026,
- "city": "San Diego",
- "country": "United States",
+ "found_dates": true,
+ "year": 2027,
+ "city": "Kyoto",
+ "country": "Japan",
  "venue": null,
- "conference_start": "2026-07-03",
- "conference_end": "2026-07-04",
- "milestones": [],
+ "conference_start": "2027-08-18",
+ "conference_end": "2027-08-19",
+ "milestones": [
+  {
+   "label": "Submission deadline (archival and non-archival)",
+   "type": "paper",
+   "date": "2027-03-18",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Notification of acceptance",
+   "type": "notification",
+   "date": "2027-05-20",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Camera-ready papers due",
+   "type": "camera_ready",
+   "date": "2027-06-12",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  }
+ ],
  "tracks_note": null,
  "follow_url": null
 }

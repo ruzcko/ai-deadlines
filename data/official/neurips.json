@@ -1,26 +1,26 @@
 {
  "key": "neurips",
  "title": "NeurIPS",
- "fetched_at": "2026-12-14T00:32:08Z",
+ "fetched_at": "2026-12-16T19:25:45Z",
  "urls": [
   "https://neurips.cc/Conferences/2026/CallForPapers",
   "https://neurips.cc/Conferences/2026/Dates",
   "https://neurips.cc/"
  ],
  "errors": [],
- "content_hash": "22ecb1353cf81360",
+ "content_hash": "6fb0d31acb5e6308",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 5894,
-  "output": 993
+  "input": 5886,
+  "output": 846
  },
  "found_dates": true,
  "year": 2026,
  "city": "Sydney",
- "country": null,
+ "country": "Australia",
  "venue": null,
  "conference_start": "2026-12-06",
- "conference_end": "2026-12-13",
+ "conference_end": "2026-12-12",
  "milestones": [
   {
    "label": "Paper Abstract Submission Deadline",
@@ -34,30 +34,6 @@
    "label": "Full Paper Submission Deadline",
    "type": "paper",
    "date": "2026-05-06",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Workshop Application Deadline",
-   "type": "workshop",
-   "date": "2026-06-06",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Tutorial Submission Deadline",
-   "type": "tutorial",
-   "date": "2026-07-04",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Workshop Acceptance Notifications",
-   "type": "workshop",
-   "date": "2026-07-11",
    "time": null,
    "timezone": "AoE",
    "tentative": false
@@ -87,9 +63,17 @@
    "tentative": false
   },
   {
-   "label": "Tutorial Decision Notification",
-   "type": "tutorial",
-   "date": "2026-08-07",
+   "label": "Paper Author Notifications",
+   "type": "notification",
+   "date": "2026-09-24",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Paper Camera Ready Deadline",
+   "type": "camera_ready",
+   "date": "2026-11-06",
    "time": null,
    "timezone": "AoE",
    "tentative": false
@@ -103,14 +87,6 @@
    "tentative": false
   },
   {
-   "label": "Paper Author Notifications",
-   "type": "notification",
-   "date": "2026-09-24",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
    "label": "Early Registration Deadline",
    "type": "registration",
    "date": "2026-10-30",
@@ -119,14 +95,22 @@
    "tentative": false
   },
   {
-   "label": "Paper Camera Ready Deadline",
-   "type": "camera_ready",
-   "date": "2026-11-06",
+   "label": "Workshop Application Deadline",
+   "type": "workshop",
+   "date": "2026-06-06",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Tutorial Submission Deadline",
+   "type": "tutorial",
+   "date": "2026-07-04",
    "time": null,
    "timezone": "AoE",
    "tentative": false
   }
  ],
- "tracks_note": "Dates are for the Main Conference Paper Submission track; satellite meetings take place in Atlanta and Paris alongside Sydney.",
+ "tracks_note": null,
  "follow_url": null
 }
