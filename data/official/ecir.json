@@ -1,16 +1,16 @@
 {
  "key": "ecir",
  "title": "ECIR",
- "fetched_at": "2026-12-08T21:08:42Z",
+ "fetched_at": "2026-12-16T04:14:03Z",
  "urls": [
   "https://www.ecir2027.co.uk/"
  ],
  "errors": [],
- "content_hash": "e758748a05fe7962",
+ "content_hash": "b4b44ef8cb6c7a61",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 1451,
-  "output": 1524
+  "output": 1404
  },
  "found_dates": true,
  "year": 2027,
@@ -37,23 +37,7 @@
    "tentative": true
   },
   {
-   "label": "Full paper submission",
-   "type": "paper",
-   "date": "2026-10-05",
-   "time": null,
-   "timezone": null,
-   "tentative": true
-  },
-  {
-   "label": "Short paper abstract paper submission",
-   "type": "abstract",
-   "date": "2026-10-05",
-   "time": null,
-   "timezone": null,
-   "tentative": true
-  },
-  {
-   "label": "IR for Good paper submission",
+   "label": "Full paper submission Short paper abstract paper submission IR for Good paper submission",
    "type": "paper",
    "date": "2026-10-05",
    "time": null,
@@ -78,7 +62,7 @@
   },
   {
    "label": "Workshop proposal notifications",
-   "type": "notification",
+   "type": "workshop",
    "date": "2026-10-19",
    "time": null,
    "timezone": null,
@@ -126,7 +110,7 @@
   },
   {
    "label": "Industry Day submission",
-   "type": "paper",
+   "type": "other",
    "date": "2026-11-09",
    "time": null,
    "timezone": null,
@@ -157,16 +141,8 @@
    "tentative": true
   },
   {
-   "label": "Early registration deadline",
-   "type": "registration",
-   "date": "2026-12-21",
-   "time": null,
-   "timezone": null,
-   "tentative": true
-  },
-  {
    "label": "Tutorial Camera Ready Deadline",
-   "type": "camera_ready",
+   "type": "tutorial",
    "date": "2027-01-10",
    "time": null,
    "timezone": null,
@@ -176,6 +152,14 @@
    "label": "All Camera Ready Deadline",
    "type": "camera_ready",
    "date": "2027-01-10",
+   "time": null,
+   "timezone": null,
+   "tentative": true
+  },
+  {
+   "label": "Early registration deadline",
+   "type": "registration",
+   "date": "2027-01-13",
    "time": null,
    "timezone": null,
    "tentative": true

@@ -1,21 +1,21 @@
 {
  "key": "mathai",
  "title": "MathAI",
- "fetched_at": "2026-12-06T17:43:26Z",
+ "fetched_at": "2026-12-16T04:09:09Z",
  "urls": [
   "https://mathai.club"
  ],
  "errors": [],
- "content_hash": "731de999b2567257",
+ "content_hash": "bd8d95b1bb2c92b0",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 5120,
-  "output": 771
+  "output": 739
  },
  "found_dates": true,
  "year": 2027,
  "city": "Abu Dhabi",
- "country": "UAE",
+ "country": "United Arab Emirates",
  "venue": null,
  "conference_start": "2027-03-22",
  "conference_end": "2027-03-24",
@@ -24,12 +24,12 @@
    "label": "Submissions open on OpenReview",
    "type": "other",
    "date": "2026-11-01",
-   "time": "23:59",
-   "timezone": "Europe/London",
+   "time": null,
+   "timezone": null,
    "tentative": false
   },
   {
-   "label": "Abstract registration: title, abstract and track on OpenReview",
+   "label": "Abstract registration: title, abstract and track on OpenReview; the PDF may follow",
    "type": "abstract",
    "date": "2026-12-20",
    "time": "23:59",
@@ -45,27 +45,35 @@
    "tentative": false
   },
   {
+   "label": "Free registration until",
+   "type": "registration",
+   "date": "2027-01-15",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
    "label": "Reviews",
    "type": "review_release",
    "date": "2027-02-20",
-   "time": "23:59",
-   "timezone": "Europe/London",
+   "time": null,
+   "timezone": null,
    "tentative": false
   },
   {
-   "label": "Author responses start",
+   "label": "author responses start",
    "type": "rebuttal_start",
    "date": "2027-02-24",
-   "time": "23:59",
-   "timezone": "Europe/London",
+   "time": null,
+   "timezone": null,
    "tentative": false
   },
   {
-   "label": "Author responses deadline",
+   "label": "author responses end",
    "type": "rebuttal_end",
    "date": "2027-03-03",
-   "time": "23:59",
-   "timezone": "Europe/London",
+   "time": null,
+   "timezone": null,
    "tentative": false
   },
   {
@@ -77,17 +85,9 @@
    "tentative": false
   },
   {
-   "label": "Camera-ready papers",
+   "label": "camera-ready papers by",
    "type": "camera_ready",
    "date": "2027-03-20",
-   "time": "23:59",
-   "timezone": "Europe/London",
-   "tentative": false
-  },
-  {
-   "label": "Free registration deadline",
-   "type": "registration",
-   "date": "2026-12-20",
    "time": "23:59",
    "timezone": "Europe/London",
    "tentative": false
