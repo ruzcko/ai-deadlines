@@ -1,18 +1,18 @@
 {
  "key": "wacv",
  "title": "WACV",
- "fetched_at": "2026-12-15T06:15:55Z",
+ "fetched_at": "2026-12-17T15:47:01Z",
  "urls": [
   "https://wacv.thecvf.com/Conferences/2027/CallForPapers",
   "https://wacv.thecvf.com/Conferences/2027/Dates",
   "https://wacv.thecvf.com/"
  ],
  "errors": [],
- "content_hash": "f99078593a37f827",
+ "content_hash": "e8e3f31053448a53",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 2695,
-  "output": 1034
+  "input": 2704,
+  "output": 1285
  },
  "found_dates": true,
  "year": 2027,
@@ -22,14 +22,6 @@
  "conference_start": "2027-01-04",
  "conference_end": "2027-01-08",
  "milestones": [
-  {
-   "label": "Early Registration Deadline",
-   "type": "registration",
-   "date": "2026-11-08",
-   "time": "04:59",
-   "timezone": "UTC",
-   "tentative": false
-  },
   {
    "label": "Round 1 Paper Registration Deadline",
    "type": "abstract",
@@ -60,6 +52,22 @@
    "date": "2026-08-09",
    "time": null,
    "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Workshop Proposal Deadline",
+   "type": "workshop",
+   "date": "2026-08-08",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Workshop Acceptance Notification",
+   "type": "workshop",
+   "date": "2026-08-16",
+   "time": null,
+   "timezone": null,
    "tentative": false
   },
   {
@@ -119,14 +127,38 @@
    "tentative": false
   },
   {
-   "label": "Workshop Proposal Deadline",
-   "type": "workshop",
-   "date": "2026-08-08",
+   "label": "Early Registration Deadline",
+   "type": "registration",
+   "date": "2026-11-08",
+   "time": "04:59",
+   "timezone": "UTC",
+   "tentative": false
+  },
+  {
+   "label": "Demo Submission Deadline",
+   "type": "other",
+   "date": "2026-12-18",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Demo Submission Notification",
+   "type": "other",
+   "date": "2026-12-21",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "YouTube Video Deadline for Posters and Orals",
+   "type": "other",
+   "date": "2026-12-22",
    "time": null,
    "timezone": "AoE",
    "tentative": false
   }
  ],
- "tracks_note": "WACV 2027 operates in two submission cycles (Round 1 and Round 2) across the Applications, Algorithms, and Evaluations & Datasets tracks.",
+ "tracks_note": "Submissions are organized into Round 1 and Round 2 review cycles across the Evaluation & Datasets, Applications, and Algorithms tracks.",
  "follow_url": null
 }
