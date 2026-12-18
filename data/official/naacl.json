@@ -1,15 +1,15 @@
 {
  "key": "naacl",
  "title": "NAACL",
- "fetched_at": "2026-12-06T17:45:18Z",
+ "fetched_at": "2026-12-18T15:40:56Z",
  "urls": [
   "https://2027.naacl.org/"
  ],
  "errors": [],
- "content_hash": "b0d799f332f83560",
+ "content_hash": "7e01f1db935ccf52",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 945,
+  "input": 977,
   "output": 1039
  },
  "found_dates": true,
@@ -30,7 +30,7 @@
   },
   {
    "label": "Workshop notification of acceptance",
-   "type": "other",
+   "type": "workshop",
    "date": "2026-10-02",
    "time": "23:59",
    "timezone": "AoE",
@@ -62,7 +62,7 @@
   },
   {
    "label": "Notification of acceptance (tutorials)",
-   "type": "other",
+   "type": "tutorial",
    "date": "2026-11-25",
    "time": "23:59",
    "timezone": "AoE",

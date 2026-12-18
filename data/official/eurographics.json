@@ -1,16 +1,16 @@
 {
  "key": "eurographics",
  "title": "Eurographics",
- "fetched_at": "2026-12-05T17:57:05Z",
+ "fetched_at": "2026-12-18T15:37:28Z",
  "urls": [
   "https://eg2027.isti.cnr.it/"
  ],
  "errors": [],
- "content_hash": "32593cdf71a00de4",
+ "content_hash": "927fb812d482dbfb",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 797,
-  "output": 197
+  "input": 799,
+  "output": 199
  },
  "found_dates": true,
  "year": 2027,
@@ -22,13 +22,13 @@
  "milestones": [
   {
    "label": "full STAR submission deadline",
-   "type": "paper",
+   "type": "other",
    "date": "2026-10-19",
    "time": "23:59",
    "timezone": "AoE",
    "tentative": false
   }
  ],
- "tracks_note": "Dates are specified for State of the Art Reports (STAR).",
+ "tracks_note": "Dates listed include the STAR (State of the Art Reports) submission deadline.",
  "follow_url": null
 }
