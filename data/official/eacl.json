@@ -1,17 +1,17 @@
 {
  "key": "eacl",
  "title": "EACL",
- "fetched_at": "2026-12-05T17:55:19Z",
+ "fetched_at": "2026-12-19T14:59:02Z",
  "urls": [
   "https://2027.eacl.org/calls/papers/",
   "https://2027.eacl.org"
  ],
  "errors": [],
- "content_hash": "9cf1e2e948b037e8",
+ "content_hash": "7e023c417e399a2f",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 4075,
-  "output": 824
+  "input": 4118,
+  "output": 726
  },
  "found_dates": true,
  "year": 2027,
@@ -38,7 +38,7 @@
    "tentative": false
   },
   {
-   "label": "Author response period",
+   "label": "Author response period (start)",
    "type": "rebuttal_start",
    "date": "2026-09-14",
    "time": null,
@@ -46,27 +46,11 @@
    "tentative": false
   },
   {
-   "label": "Author response period end",
+   "label": "Author response period (end)",
    "type": "rebuttal_end",
    "date": "2026-09-19",
-   "time": null,
-   "timezone": null,
-   "tentative": false
-  },
-  {
-   "label": "Reviewer engagement and Author-reviewer discussion start",
-   "type": "other",
-   "date": "2026-09-20",
-   "time": null,
-   "timezone": null,
-   "tentative": false
-  },
-  {
-   "label": "Reviewer engagement and Author-reviewer discussion end",
-   "type": "other",
-   "date": "2026-09-24",
-   "time": null,
-   "timezone": null,
+   "time": "23:59",
+   "timezone": "AoE",
    "tentative": false
   },
   {
@@ -102,6 +86,6 @@
    "tentative": false
   }
  ],
- "tracks_note": null,
+ "tracks_note": "Papers must be submitted through ARR (latest ARR 2026 August cycle) and then committed to EACL 2027.",
  "follow_url": null
 }

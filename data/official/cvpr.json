@@ -1,18 +1,18 @@
 {
  "key": "cvpr",
  "title": "CVPR",
- "fetched_at": "2026-12-14T00:30:53Z",
+ "fetched_at": "2026-12-19T15:04:08Z",
  "urls": [
   "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
   "https://cvpr.thecvf.com/Conferences/2027/Dates",
   "https://cvpr.thecvf.com/"
  ],
  "errors": [],
- "content_hash": "dcd49e7b82403efc",
+ "content_hash": "d2f8eb1d9d3c7262",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 3091,
-  "output": 769
+  "input": 3180,
+  "output": 772
  },
  "found_dates": true,
  "year": 2027,
@@ -71,7 +71,7 @@
    "tentative": false
   },
   {
-   "label": "Rebuttal Period",
+   "label": "Rebuttal Period start",
    "type": "rebuttal_start",
    "date": "2027-01-25",
    "time": null,
@@ -83,7 +83,7 @@
    "type": "rebuttal_end",
    "date": "2027-02-01",
    "time": null,
-   "timezone": null,
+   "timezone": "AoE",
    "tentative": false
   },
   {

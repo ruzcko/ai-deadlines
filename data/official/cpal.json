@@ -1,16 +1,16 @@
 {
  "key": "cpal",
  "title": "CPAL",
- "fetched_at": "2026-12-13T00:52:34Z",
+ "fetched_at": "2026-12-19T15:02:19Z",
  "urls": [
   "https://cpal.cc/"
  ],
  "errors": [],
- "content_hash": "81803e2c11e7eae2",
+ "content_hash": "0fcad37d74cb3a84",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1139,
-  "output": 527
+  "input": 1162,
+  "output": 460
  },
  "found_dates": true,
  "year": 2027,
@@ -21,14 +21,6 @@
  "conference_end": "2027-03-26",
  "milestones": [
   {
-   "label": "Proceedings Track submission deadline",
-   "type": "paper",
-   "date": "2026-12-17",
-   "time": "23:59",
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
    "label": "tutorial proposals",
    "type": "tutorial",
    "date": "2026-12-15",
@@ -37,8 +29,8 @@
    "tentative": false
   },
   {
-   "label": "Rising Stars applications",
-   "type": "other",
+   "label": "Proceedings Track submission deadline",
+   "type": "paper",
    "date": "2026-12-17",
    "time": "23:59",
    "timezone": "AoE",
@@ -53,22 +45,22 @@
    "tentative": false
   },
   {
-   "label": "notification",
-   "type": "notification",
-   "date": "2027-02-01",
-   "time": null,
-   "timezone": null,
-   "tentative": false
-  },
-  {
    "label": "Recent Spotlight submission deadline",
    "type": "paper",
    "date": "2027-01-18",
    "time": "23:59",
    "timezone": "AoE",
    "tentative": false
+  },
+  {
+   "label": "notification",
+   "type": "notification",
+   "date": "2027-02-01",
+   "time": null,
+   "timezone": null,
+   "tentative": false
   }
  ],
- "tracks_note": "Dates cover both the Proceedings Track and the Recent Spotlight Track.",
+ "tracks_note": "Dates cover the Proceedings Track, Recent Spotlight Track, and tutorial proposals.",
  "follow_url": null
 }

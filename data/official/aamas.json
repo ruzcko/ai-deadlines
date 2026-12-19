@@ -1,16 +1,16 @@
 {
  "key": "aamas",
  "title": "AAMAS",
- "fetched_at": "2026-12-11T02:20:47Z",
+ "fetched_at": "2026-12-19T14:59:48Z",
  "urls": [
   "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
  ],
  "errors": [],
- "content_hash": "ac834febf1d1890e",
+ "content_hash": "df1777ff23552fb0",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1210,
-  "output": 720
+  "input": 1216,
+  "output": 734
  },
  "found_dates": true,
  "year": 2027,
@@ -93,6 +93,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates are reported for the Main Track, alongside workshop and tutorial proposal deadlines.",
+ "tracks_note": "Dates extracted primarily for the Main Track; Blue Sky Ideas, Fast Track, Demos, and Doctoral Consortium dates are also listed on the page.",
  "follow_url": null
 }

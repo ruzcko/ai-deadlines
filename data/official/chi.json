@@ -1,115 +1,26 @@
 {
  "key": "chi",
  "title": "CHI",
- "fetched_at": "2026-12-16T19:35:56Z",
+ "fetched_at": "2026-12-19T15:09:45Z",
  "urls": [
   "https://chi2027.acm.org/authors/papers/",
   "https://chi2027.acm.org/"
  ],
  "errors": [],
- "content_hash": "892a2972a309be7c",
+ "content_hash": "503ccaca760086b0",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 4917,
-  "output": 874
+  "input": 344,
+  "output": 64
  },
- "found_dates": true,
+ "found_dates": false,
  "year": 2027,
- "city": "Pittsburgh",
- "country": "USA",
- "venue": "David L. Lawrence Convention Center",
- "conference_start": "2027-05-10",
- "conference_end": "2027-05-14",
- "milestones": [
-  {
-   "label": "Paper submission deadline, including videos and supplementary materials",
-   "type": "paper",
-   "date": "2026-09-10",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Workshops Organizer Submission Due",
-   "type": "workshop",
-   "date": "2026-10-01",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Reviews released",
-   "type": "review_release",
-   "date": "2026-11-05",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Workshops Notification",
-   "type": "notification",
-   "date": "2026-11-19",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Resubmission deadline",
-   "type": "rebuttal_end",
-   "date": "2026-12-03",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Final notification",
-   "type": "notification",
-   "date": "2026-12-17",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "E-Rights completion deadline",
-   "type": "other",
-   "date": "2027-01-07",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "TAPS submission deadline (Author must upload their final paper source to TAPS for processing)",
-   "type": "camera_ready",
-   "date": "2027-01-14",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Publication-Ready deadline (Authors upload final TAPS-approved version to PCS, including supplemental materials and optional video previews)",
-   "type": "camera_ready",
-   "date": "2027-02-18",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Conference registration deadline",
-   "type": "registration",
-   "date": "2027-03-04",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Video presentation deadline",
-   "type": "other",
-   "date": "2027-03-04",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  }
- ],
+ "city": null,
+ "country": null,
+ "venue": null,
+ "conference_start": null,
+ "conference_end": null,
+ "milestones": [],
  "tracks_note": null,
  "follow_url": null
 }

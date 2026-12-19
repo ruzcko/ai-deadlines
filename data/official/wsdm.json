@@ -1,24 +1,24 @@
 {
  "key": "wsdm",
  "title": "WSDM",
- "fetched_at": "2026-12-16T04:08:57Z",
+ "fetched_at": "2026-12-19T15:05:15Z",
  "urls": [
   "https://www.wsdm-conference.org/2027/"
  ],
  "errors": [],
- "content_hash": "e943ea10542e1dfa",
+ "content_hash": "08723aa6dbd0fcbe",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 1241,
-  "output": 123
+  "input": 311,
+  "output": 64
  },
- "found_dates": true,
+ "found_dates": false,
  "year": 2027,
- "city": "Hong Kong",
+ "city": null,
  "country": null,
- "venue": "Cordis, Hong Kong, 555 Shanghai St, Mong Kok",
- "conference_start": "2027-02-15",
- "conference_end": "2027-02-19",
+ "venue": null,
+ "conference_start": null,
+ "conference_end": null,
  "milestones": [],
  "tracks_note": null,
  "follow_url": null
