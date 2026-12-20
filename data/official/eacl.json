@@ -1,17 +1,17 @@
 {
  "key": "eacl",
  "title": "EACL",
- "fetched_at": "2026-12-19T14:59:02Z",
+ "fetched_at": "2026-12-20T15:20:20Z",
  "urls": [
   "https://2027.eacl.org/calls/papers/",
   "https://2027.eacl.org"
  ],
  "errors": [],
- "content_hash": "7e023c417e399a2f",
+ "content_hash": "8995920d6d296b17",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 4118,
-  "output": 726
+  "input": 4182,
+  "output": 982
  },
  "found_dates": true,
  "year": 2027,
@@ -38,17 +38,33 @@
    "tentative": false
   },
   {
-   "label": "Author response period (start)",
+   "label": "Author response period",
    "type": "rebuttal_start",
    "date": "2026-09-14",
-   "time": null,
-   "timezone": null,
+   "time": "23:59",
+   "timezone": "AoE",
    "tentative": false
   },
   {
    "label": "Author response period (end)",
    "type": "rebuttal_end",
    "date": "2026-09-19",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Reviewer engagement and Author-reviewer discussion",
+   "type": "other",
+   "date": "2026-09-20",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Reviewer engagement and Author-reviewer discussion (end)",
+   "type": "other",
+   "date": "2026-09-24",
    "time": "23:59",
    "timezone": "AoE",
    "tentative": false
@@ -84,8 +100,24 @@
    "time": "23:59",
    "timezone": "AoE",
    "tentative": false
+  },
+  {
+   "label": "Main conference authors must register their papers by",
+   "type": "registration",
+   "date": "2027-01-11",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "early registration closes",
+   "type": "registration",
+   "date": "2027-02-08",
+   "time": null,
+   "timezone": null,
+   "tentative": false
   }
  ],
- "tracks_note": "Papers must be submitted through ARR (latest ARR 2026 August cycle) and then committed to EACL 2027.",
+ "tracks_note": null,
  "follow_url": null
 }

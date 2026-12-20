@@ -1,25 +1,82 @@
 {
  "key": "iui",
  "title": "IUI",
- "fetched_at": "2026-12-19T14:52:40Z",
+ "fetched_at": "2026-12-20T15:13:08Z",
  "urls": [
   "https://iui.acm.org/2026/"
  ],
  "errors": [],
- "content_hash": "5e1a27a35b1946bd",
+ "content_hash": "dcef284ef05d6baa",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 309,
-  "output": 64
+  "input": 1276,
+  "output": 539
  },
- "found_dates": false,
+ "found_dates": true,
  "year": 2026,
- "city": null,
- "country": null,
+ "city": "Limassol",
+ "country": "Cyprus",
  "venue": null,
  "conference_start": null,
  "conference_end": null,
- "milestones": [],
+ "milestones": [
+  {
+   "label": "Abstract",
+   "type": "abstract",
+   "date": "2025-10-03",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Full paper",
+   "type": "paper",
+   "date": "2025-10-10",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Decision notification",
+   "type": "notification",
+   "date": "2025-12-12",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Camera-ready submission",
+   "type": "camera_ready",
+   "date": "2026-01-23",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Author registration deadline",
+   "type": "registration",
+   "date": "2026-01-23",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Workshop Proposals",
+   "type": "workshop",
+   "date": "2025-08-29",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Tutorial Proposals",
+   "type": "tutorial",
+   "date": "2025-10-17",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  }
+ ],
  "tracks_note": null,
  "follow_url": null
 }

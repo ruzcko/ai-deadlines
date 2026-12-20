@@ -1,22 +1,22 @@
 {
  "key": "mathai",
  "title": "MathAI",
- "fetched_at": "2026-12-19T15:10:56Z",
+ "fetched_at": "2026-12-20T15:27:16Z",
  "urls": [
   "https://mathai.club"
  ],
  "errors": [],
- "content_hash": "17dcbd33efa3f632",
+ "content_hash": "72a9002abb43c0b8",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 5703,
-  "output": 734
+  "input": 5499,
+  "output": 721
  },
  "found_dates": true,
  "year": 2027,
  "city": "Abu Dhabi",
  "country": "United Arab Emirates",
- "venue": null,
+ "venue": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
  "conference_start": "2027-03-22",
  "conference_end": "2027-03-24",
  "milestones": [
@@ -24,12 +24,12 @@
    "label": "Submissions open on OpenReview",
    "type": "other",
    "date": "2026-11-01",
-   "time": null,
-   "timezone": null,
+   "time": "23:59",
+   "timezone": "Europe/London",
    "tentative": false
   },
   {
-   "label": "Abstract registration",
+   "label": "Abstract registration: title, abstract and track on OpenReview; the PDF may follow",
    "type": "abstract",
    "date": "2026-12-20",
    "time": "23:59",
@@ -37,7 +37,7 @@
    "tentative": false
   },
   {
-   "label": "Full paper deadline",
+   "label": "Full paper deadline: PDF uploaded to the registered submission",
    "type": "paper",
    "date": "2027-01-15",
    "time": "23:59",
@@ -45,15 +45,7 @@
    "tentative": false
   },
   {
-   "label": "Free registration until",
-   "type": "registration",
-   "date": "2027-01-15",
-   "time": null,
-   "timezone": null,
-   "tentative": false
-  },
-  {
-   "label": "Reviews",
+   "label": "Reviews end",
    "type": "review_release",
    "date": "2027-02-20",
    "time": "23:59",
@@ -64,8 +56,8 @@
    "label": "Author responses start",
    "type": "rebuttal_start",
    "date": "2027-02-24",
-   "time": null,
-   "timezone": null,
+   "time": "23:59",
+   "timezone": "Europe/London",
    "tentative": false
   },
   {
@@ -85,7 +77,7 @@
    "tentative": false
   },
   {
-   "label": "Camera-ready papers",
+   "label": "camera-ready papers",
    "type": "camera_ready",
    "date": "2027-03-20",
    "time": "23:59",

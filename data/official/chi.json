@@ -1,26 +1,123 @@
 {
  "key": "chi",
  "title": "CHI",
- "fetched_at": "2026-12-19T15:09:45Z",
+ "fetched_at": "2026-12-20T15:25:43Z",
  "urls": [
   "https://chi2027.acm.org/authors/papers/",
   "https://chi2027.acm.org/"
  ],
  "errors": [],
- "content_hash": "503ccaca760086b0",
+ "content_hash": "3be892dbf480c025",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 344,
-  "output": 64
+  "input": 4912,
+  "output": 926
  },
- "found_dates": false,
+ "found_dates": true,
  "year": 2027,
- "city": null,
- "country": null,
- "venue": null,
- "conference_start": null,
- "conference_end": null,
- "milestones": [],
- "tracks_note": null,
+ "city": "Pittsburgh",
+ "country": "USA",
+ "venue": "David L. Lawrence Convention Center",
+ "conference_start": "2027-05-10",
+ "conference_end": "2027-05-14",
+ "milestones": [
+  {
+   "label": "Submission site open",
+   "type": "other",
+   "date": "2026-08-13",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Paper submission deadline, including videos and supplementary materials",
+   "type": "paper",
+   "date": "2026-09-10",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Workshops Organizer Submission Due",
+   "type": "workshop",
+   "date": "2026-10-01",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Reviews released",
+   "type": "review_release",
+   "date": "2026-11-05",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Workshops Notification",
+   "type": "notification",
+   "date": "2026-11-19",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Resubmission deadline",
+   "type": "rebuttal_end",
+   "date": "2026-12-03",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Final notification",
+   "type": "notification",
+   "date": "2026-12-17",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "E-Rights completion deadline",
+   "type": "other",
+   "date": "2027-01-07",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "TAPS submission deadline",
+   "type": "camera_ready",
+   "date": "2027-01-14",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Publication-Ready deadline",
+   "type": "camera_ready",
+   "date": "2027-02-18",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Conference registration deadline",
+   "type": "registration",
+   "date": "2027-03-04",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Video presentation deadline",
+   "type": "other",
+   "date": "2027-03-04",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  }
+ ],
+ "tracks_note": "Dates primarily reflect the Papers track review cycle, which includes a revise-and-resubmit phase.",
  "follow_url": null
 }

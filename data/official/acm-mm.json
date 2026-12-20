@@ -1,26 +1,91 @@
 {
  "key": "acm-mm",
  "title": "ACM MM",
- "fetched_at": "2026-12-19T14:57:15Z",
+ "fetched_at": "2026-12-20T15:16:55Z",
  "urls": [
   "https://2026.acmmm.org/site/important-dates.html",
   "https://2026.acmmm.org/"
  ],
  "errors": [],
- "content_hash": "dfe89310ea092b30",
+ "content_hash": "d805c5cf256db0c1",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 346,
-  "output": 64
+  "input": 1660,
+  "output": 480
  },
- "found_dates": false,
+ "found_dates": true,
  "year": 2026,
- "city": null,
- "country": null,
+ "city": "Rio de Janeiro",
+ "country": "Brazil",
  "venue": null,
- "conference_start": null,
- "conference_end": null,
- "milestones": [],
- "tracks_note": null,
+ "conference_start": "2026-11-10",
+ "conference_end": "2026-11-14",
+ "milestones": [
+  {
+   "label": "Main Track Contribution Registration",
+   "type": "abstract",
+   "date": "2026-03-25",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "Main Track Contribution Submission",
+   "type": "paper",
+   "date": "2026-04-01",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "Main Track Supplementary Submission",
+   "type": "supplementary",
+   "date": "2026-04-08",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "Main Track Rebuttal",
+   "type": "rebuttal_end",
+   "date": "2026-06-04",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "Main Track Author Notification",
+   "type": "notification",
+   "date": "2026-07-09",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "Main Track Camera-Ready",
+   "type": "camera_ready",
+   "date": "2026-08-06",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "Main Track Author Registration",
+   "type": "registration",
+   "date": "2026-08-31",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "Workshops Proposal Submission",
+   "type": "workshop",
+   "date": "2026-02-12",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  }
+ ],
+ "tracks_note": "Dates reported are primarily for the Main Track; proposal deadlines for Workshops are also included.",
  "follow_url": null
 }
