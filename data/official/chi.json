@@ -1,17 +1,17 @@
 {
  "key": "chi",
  "title": "CHI",
- "fetched_at": "2026-12-20T15:25:43Z",
+ "fetched_at": "2026-12-21T18:47:00Z",
  "urls": [
   "https://chi2027.acm.org/authors/papers/",
   "https://chi2027.acm.org/"
  ],
  "errors": [],
- "content_hash": "3be892dbf480c025",
+ "content_hash": "81a251a3740c12ed",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 4912,
-  "output": 926
+  "output": 975
  },
  "found_dates": true,
  "year": 2027,
@@ -48,6 +48,14 @@
   {
    "label": "Reviews released",
    "type": "review_release",
+   "date": "2026-11-05",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Revise papers start",
+   "type": "rebuttal_start",
    "date": "2026-11-05",
    "time": null,
    "timezone": "AoE",
@@ -118,6 +126,6 @@
    "tentative": false
   }
  ],
- "tracks_note": "Dates primarily reflect the Papers track review cycle, which includes a revise-and-resubmit phase.",
+ "tracks_note": null,
  "follow_url": null
 }
