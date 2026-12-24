@@ -1,16 +1,16 @@
 {
  "key": "acl",
  "title": "ACL",
- "fetched_at": "2026-12-14T00:31:34Z",
+ "fetched_at": "2026-12-24T16:20:53Z",
  "urls": [
   "https://2027.aclweb.org"
  ],
  "errors": [],
- "content_hash": "be70cd9b459e1dd5",
+ "content_hash": "a4bd84d00d4505f6",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 745,
-  "output": 755
+  "input": 770,
+  "output": 540
  },
  "found_dates": true,
  "year": 2027,
@@ -90,6 +90,22 @@
    "date": "2027-05-21",
    "time": "23:59",
    "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Tutorials",
+   "type": "tutorial",
+   "date": "2027-08-17",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "Co-located workshops and conferences",
+   "type": "workshop",
+   "date": "2027-08-18",
+   "time": null,
+   "timezone": null,
    "tentative": false
   }
  ],
