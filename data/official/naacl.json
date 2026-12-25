@@ -1,16 +1,16 @@
 {
  "key": "naacl",
  "title": "NAACL",
- "fetched_at": "2026-12-18T15:40:56Z",
+ "fetched_at": "2026-12-25T16:25:46Z",
  "urls": [
   "https://2027.naacl.org/"
  ],
  "errors": [],
- "content_hash": "7e01f1db935ccf52",
+ "content_hash": "44d0ef10eceb746f",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 977,
-  "output": 1039
+  "input": 999,
+  "output": 898
  },
  "found_dates": true,
  "year": 2027,
@@ -24,14 +24,6 @@
    "label": "Workshop proposal deadline",
    "type": "workshop",
    "date": "2026-09-04",
-   "time": "23:59",
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Workshop notification of acceptance",
-   "type": "workshop",
-   "date": "2026-10-02",
    "time": "23:59",
    "timezone": "AoE",
    "tentative": false
@@ -56,14 +48,6 @@
    "label": "Industry track submission deadline",
    "type": "paper",
    "date": "2026-11-13",
-   "time": "23:59",
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Notification of acceptance (tutorials)",
-   "type": "tutorial",
-   "date": "2026-11-25",
    "time": "23:59",
    "timezone": "AoE",
    "tentative": false

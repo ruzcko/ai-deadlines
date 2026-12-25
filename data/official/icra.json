@@ -1,23 +1,23 @@
 {
  "key": "icra",
  "title": "ICRA",
- "fetched_at": "2026-12-19T15:12:19Z",
+ "fetched_at": "2026-12-25T16:34:45Z",
  "urls": [
   "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
   "https://2027.ieee-icra.org/"
  ],
  "errors": [],
- "content_hash": "236d5a3ed93a028e",
+ "content_hash": "202f07f2bc86cd59",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 4026,
-  "output": 855
+  "input": 4029,
+  "output": 652
  },
  "found_dates": true,
  "year": 2027,
  "city": "Seoul",
  "country": "Republic of Korea",
- "venue": "Coex",
+ "venue": "Coex – Convention & Exhibition Center",
  "conference_start": "2027-05-24",
  "conference_end": "2027-05-28",
  "milestones": [
@@ -30,15 +30,7 @@
    "tentative": false
   },
   {
-   "label": "Submission of accompanying videos: Open (1)",
-   "type": "supplementary",
-   "date": "2026-08-05",
-   "time": null,
-   "timezone": null,
-   "tentative": false
-  },
-  {
-   "label": "Submission of accompanying videos: Close (1)",
+   "label": "Submission of accompanying videos (window 1 end)",
    "type": "supplementary",
    "date": "2026-09-09",
    "time": null,
@@ -46,27 +38,11 @@
    "tentative": false
   },
   {
-   "label": "Submission of accompanying videos: Open (2)",
-   "type": "supplementary",
-   "date": "2026-09-18",
-   "time": null,
-   "timezone": null,
-   "tentative": false
-  },
-  {
-   "label": "Submission of accompanying videos: Close (2)",
+   "label": "Submission of accompanying videos (window 2 end)",
    "type": "supplementary",
    "date": "2026-09-22",
    "time": "23:59",
    "timezone": "PST",
-   "tentative": false
-  },
-  {
-   "label": "Deadline for transfer of journal papers to ICRA 2027",
-   "type": "paper",
-   "date": "2026-12-31",
-   "time": null,
-   "timezone": null,
    "tentative": false
   },
   {

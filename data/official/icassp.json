@@ -1,17 +1,17 @@
 {
  "key": "icassp",
  "title": "ICASSP",
- "fetched_at": "2026-12-19T15:13:54Z",
+ "fetched_at": "2026-12-25T16:36:53Z",
  "urls": [
   "https://2027.ieeeicassp.org/call-for-papers/",
   "https://2027.ieeeicassp.org/important-dates/",
   "https://2027.ieeeicassp.org"
  ],
  "errors": [],
- "content_hash": "9df0054fc71ec394",
+ "content_hash": "fe1b318a64fcb116",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 2462,
+  "input": 2471,
   "output": 678
  },
  "found_dates": true,

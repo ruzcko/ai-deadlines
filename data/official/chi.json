@@ -1,17 +1,17 @@
 {
  "key": "chi",
  "title": "CHI",
- "fetched_at": "2026-12-21T18:47:00Z",
+ "fetched_at": "2026-12-25T16:43:44Z",
  "urls": [
   "https://chi2027.acm.org/authors/papers/",
   "https://chi2027.acm.org/"
  ],
  "errors": [],
- "content_hash": "81a251a3740c12ed",
+ "content_hash": "9e64766fed133d3f",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 4912,
-  "output": 975
+  "input": 4915,
+  "output": 1006
  },
  "found_dates": true,
  "year": 2027,
@@ -38,14 +38,6 @@
    "tentative": false
   },
   {
-   "label": "Workshops Organizer Submission Due",
-   "type": "workshop",
-   "date": "2026-10-01",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
    "label": "Reviews released",
    "type": "review_release",
    "date": "2026-11-05",
@@ -54,17 +46,9 @@
    "tentative": false
   },
   {
-   "label": "Revise papers start",
+   "label": "Revise papers",
    "type": "rebuttal_start",
    "date": "2026-11-05",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Workshops Notification",
-   "type": "notification",
-   "date": "2026-11-19",
    "time": null,
    "timezone": "AoE",
    "tentative": false
@@ -94,7 +78,7 @@
    "tentative": false
   },
   {
-   "label": "TAPS submission deadline",
+   "label": "TAPS submission deadline (Author must upload their final paper source to TAPS for processing)",
    "type": "camera_ready",
    "date": "2027-01-14",
    "time": null,
@@ -102,7 +86,7 @@
    "tentative": false
   },
   {
-   "label": "Publication-Ready deadline",
+   "label": "Publication-Ready deadline (Authors upload final TAPS-approved version to PCS, including supplemental materials and optional video previews)",
    "type": "camera_ready",
    "date": "2027-02-18",
    "time": null,
@@ -121,6 +105,22 @@
    "label": "Video presentation deadline",
    "type": "other",
    "date": "2027-03-04",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Workshops Organizer Submission Due",
+   "type": "workshop",
+   "date": "2026-10-01",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Workshops Notification",
+   "type": "workshop",
+   "date": "2026-11-19",
    "time": null,
    "timezone": "AoE",
    "tentative": false

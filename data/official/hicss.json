@@ -1,21 +1,21 @@
 {
  "key": "hicss",
  "title": "HICSS",
- "fetched_at": "2026-12-24T16:24:17Z",
+ "fetched_at": "2026-12-25T16:52:42Z",
  "urls": [
   "https://hicss.hawaii.edu/"
  ],
  "errors": [],
- "content_hash": "9bd49bf5489724cc",
+ "content_hash": "2c41448306044a23",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 784,
-  "output": 116
+  "input": 785,
+  "output": 115
  },
  "found_dates": true,
  "year": 2027,
  "city": "Big Island",
- "country": "United States",
+ "country": "USA",
  "venue": "Hilton Waikoloa Village",
  "conference_start": "2027-01-05",
  "conference_end": "2027-01-08",
