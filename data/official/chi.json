@@ -1,17 +1,17 @@
 {
  "key": "chi",
  "title": "CHI",
- "fetched_at": "2026-12-25T16:43:44Z",
+ "fetched_at": "2026-12-26T15:59:32Z",
  "urls": [
   "https://chi2027.acm.org/authors/papers/",
   "https://chi2027.acm.org/"
  ],
  "errors": [],
- "content_hash": "9e64766fed133d3f",
+ "content_hash": "6feea8d4bfc4f462",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 4915,
-  "output": 1006
+  "output": 902
  },
  "found_dates": true,
  "year": 2027,
@@ -38,6 +38,14 @@
    "tentative": false
   },
   {
+   "label": "Workshops Organizer Submission Due",
+   "type": "workshop",
+   "date": "2026-10-01",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
    "label": "Reviews released",
    "type": "review_release",
    "date": "2026-11-05",
@@ -46,16 +54,16 @@
    "tentative": false
   },
   {
-   "label": "Revise papers",
-   "type": "rebuttal_start",
-   "date": "2026-11-05",
+   "label": "Workshops Notification",
+   "type": "workshop",
+   "date": "2026-11-19",
    "time": null,
    "timezone": "AoE",
    "tentative": false
   },
   {
    "label": "Resubmission deadline",
-   "type": "rebuttal_end",
+   "type": "paper",
    "date": "2026-12-03",
    "time": null,
    "timezone": "AoE",
@@ -78,7 +86,7 @@
    "tentative": false
   },
   {
-   "label": "TAPS submission deadline (Author must upload their final paper source to TAPS for processing)",
+   "label": "TAPS submission deadline",
    "type": "camera_ready",
    "date": "2027-01-14",
    "time": null,
@@ -86,7 +94,7 @@
    "tentative": false
   },
   {
-   "label": "Publication-Ready deadline (Authors upload final TAPS-approved version to PCS, including supplemental materials and optional video previews)",
+   "label": "Publication-Ready deadline",
    "type": "camera_ready",
    "date": "2027-02-18",
    "time": null,
@@ -105,22 +113,6 @@
    "label": "Video presentation deadline",
    "type": "other",
    "date": "2027-03-04",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Workshops Organizer Submission Due",
-   "type": "workshop",
-   "date": "2026-10-01",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Workshops Notification",
-   "type": "workshop",
-   "date": "2026-11-19",
    "time": null,
    "timezone": "AoE",
    "tentative": false
