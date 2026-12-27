@@ -1,15 +1,15 @@
 {
  "key": "mathai",
  "title": "MathAI",
- "fetched_at": "2026-12-26T16:04:31Z",
+ "fetched_at": "2026-12-27T16:27:30Z",
  "urls": [
   "https://mathai.club"
  ],
  "errors": [],
- "content_hash": "37b4f0cf40101654",
+ "content_hash": "a4fe192d80457409",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 6064,
+  "input": 6123,
   "output": 649
  },
  "found_dates": true,

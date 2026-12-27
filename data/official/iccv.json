@@ -1,23 +1,23 @@
 {
  "key": "iccv",
  "title": "ICCV",
- "fetched_at": "2026-12-06T17:44:26Z",
+ "fetched_at": "2026-12-27T15:57:42Z",
  "urls": [
   "https://www.thecvf.com/?p=137",
   "https://iccv.thecvf.com/Conferences/2027"
  ],
  "errors": [],
- "content_hash": "6d33cce410c4cc42",
+ "content_hash": "aa2fb3ef22b6a22f",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 708,
-  "output": 114
+  "input": 722,
+  "output": 83
  },
- "found_dates": false,
+ "found_dates": true,
  "year": 2027,
  "city": "Hong Kong",
- "country": null,
- "venue": "Hong Kong Convention and Expo Center",
+ "country": "Hong Kong",
+ "venue": "Hong Kong Convention and Expo Center (HKCEC)",
  "conference_start": "2027-10-02",
  "conference_end": "2027-10-08",
  "milestones": [],

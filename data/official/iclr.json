@@ -1,29 +1,29 @@
 {
  "key": "iclr",
  "title": "ICLR",
- "fetched_at": "2026-12-05T17:45:07Z",
+ "fetched_at": "2026-12-27T15:54:19Z",
  "urls": [
   "https://iclr.cc/Conferences/2027/CallForPapers",
   "https://iclr.cc/Conferences/2027/Dates",
   "https://iclr.cc/Conferences/2027"
  ],
  "errors": [],
- "content_hash": "880cd34393e6eec4",
+ "content_hash": "8a62a96bb6d5b195",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 2967,
-  "output": 706
+  "input": 3334,
+  "output": 635
  },
  "found_dates": true,
  "year": 2027,
- "city": null,
+ "city": "San Francisco",
  "country": "USA",
- "venue": null,
+ "venue": "Moscone Center",
  "conference_start": "2027-04-26",
  "conference_end": "2027-04-30",
  "milestones": [
   {
-   "label": "Abstract deadline",
+   "label": "Abstract Deadline",
    "type": "abstract",
    "date": "2026-09-18",
    "time": null,
@@ -31,7 +31,7 @@
    "tentative": false
   },
   {
-   "label": "Paper deadline",
+   "label": "Paper Deadline",
    "type": "paper",
    "date": "2026-09-25",
    "time": null,
@@ -39,51 +39,43 @@
    "tentative": false
   },
   {
-   "label": "Reviews released",
+   "label": "Workshop Application Deadline",
+   "type": "workshop",
+   "date": "2026-10-09",
+   "time": null,
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Reviews Released",
    "type": "review_release",
    "date": "2026-11-05",
    "time": null,
-   "timezone": "AoE",
+   "timezone": null,
    "tentative": false
   },
   {
-   "label": "Author-reviewer discussion begins",
+   "label": "Author- Reviewer Discussion Begins",
    "type": "rebuttal_start",
    "date": "2026-11-05",
    "time": null,
-   "timezone": "AoE",
+   "timezone": null,
    "tentative": false
   },
   {
-   "label": "Author-reviewer discussion ends",
+   "label": "Author- Reviewer Discussion Ends",
    "type": "rebuttal_end",
    "date": "2026-11-18",
    "time": null,
-   "timezone": "AoE",
+   "timezone": null,
    "tentative": false
   },
   {
-   "label": "Reviewer-AC discussion begins",
-   "type": "other",
-   "date": "2026-11-19",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Reviewer-AC discussion ends",
-   "type": "other",
-   "date": "2026-12-16",
-   "time": null,
-   "timezone": "AoE",
-   "tentative": false
-  },
-  {
-   "label": "Final decisions",
+   "label": "Final Decisions",
    "type": "notification",
    "date": "2026-12-16",
    "time": null,
-   "timezone": "AoE",
+   "timezone": null,
    "tentative": false
   },
   {
