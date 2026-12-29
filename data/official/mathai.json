@@ -1,16 +1,16 @@
 {
  "key": "mathai",
  "title": "MathAI",
- "fetched_at": "2026-12-27T16:27:30Z",
+ "fetched_at": "2026-12-29T17:13:21Z",
  "urls": [
   "https://mathai.club"
  ],
  "errors": [],
- "content_hash": "a4fe192d80457409",
+ "content_hash": "e675a22378e444d3",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 6123,
-  "output": 649
+  "input": 6223,
+  "output": 650
  },
  "found_dates": true,
  "year": 2027,
@@ -45,7 +45,7 @@
    "tentative": false
   },
   {
-   "label": "Reviews",
+   "label": "Reviews end",
    "type": "review_release",
    "date": "2027-02-20",
    "time": null,
