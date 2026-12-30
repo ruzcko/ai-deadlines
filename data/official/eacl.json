@@ -1,17 +1,17 @@
 {
  "key": "eacl",
  "title": "EACL",
- "fetched_at": "2026-12-25T16:39:22Z",
+ "fetched_at": "2026-12-30T17:24:05Z",
  "urls": [
   "https://2027.eacl.org/calls/papers/",
   "https://2027.eacl.org"
  ],
  "errors": [],
- "content_hash": "93c8fddc81d249af",
+ "content_hash": "c3b160ca9f05a02d",
  "model": "gemini-3.8-flash",
  "usage": {
-  "input": 4249,
-  "output": 826
+  "input": 4336,
+  "output": 968
  },
  "found_dates": true,
  "year": 2027,
@@ -38,7 +38,7 @@
    "tentative": false
   },
   {
-   "label": "Author response period (start)",
+   "label": "Author response period",
    "type": "rebuttal_start",
    "date": "2026-09-14",
    "time": null,
@@ -46,9 +46,25 @@
    "tentative": false
   },
   {
-   "label": "Author response period (end)",
+   "label": "Author response period end",
    "type": "rebuttal_end",
    "date": "2026-09-19",
+   "time": "23:59",
+   "timezone": "AoE",
+   "tentative": false
+  },
+  {
+   "label": "Reviewer engagement and Author-reviewer discussion start",
+   "type": "other",
+   "date": "2026-09-20",
+   "time": null,
+   "timezone": null,
+   "tentative": false
+  },
+  {
+   "label": "Reviewer engagement and Author-reviewer discussion end",
+   "type": "other",
+   "date": "2026-09-24",
    "time": "23:59",
    "timezone": "AoE",
    "tentative": false
@@ -86,7 +102,7 @@
    "tentative": false
   },
   {
-   "label": "Main conference authors must register their papers",
+   "label": "Main conference authors must register their papers by",
    "type": "registration",
    "date": "2027-01-11",
    "time": null,
