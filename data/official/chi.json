@@ -1,17 +1,17 @@
 {
  "key": "chi",
  "title": "CHI",
- "fetched_at": "2026-12-26T15:59:32Z",
+ "fetched_at": "2027-01-01T17:19:53Z",
  "urls": [
   "https://chi2027.acm.org/authors/papers/",
   "https://chi2027.acm.org/"
  ],
  "errors": [],
- "content_hash": "6feea8d4bfc4f462",
+ "content_hash": "8e34da4a8f3ed881",
  "model": "gemini-3.8-flash",
  "usage": {
   "input": 4915,
-  "output": 902
+  "output": 938
  },
  "found_dates": true,
  "year": 2027,
@@ -55,7 +55,7 @@
   },
   {
    "label": "Workshops Notification",
-   "type": "workshop",
+   "type": "notification",
    "date": "2026-11-19",
    "time": null,
    "timezone": "AoE",
@@ -63,7 +63,7 @@
   },
   {
    "label": "Resubmission deadline",
-   "type": "paper",
+   "type": "rebuttal_end",
    "date": "2026-12-03",
    "time": null,
    "timezone": "AoE",
@@ -86,7 +86,7 @@
    "tentative": false
   },
   {
-   "label": "TAPS submission deadline",
+   "label": "TAPS submission deadline (Author must upload their final paper source to TAPS for processing)",
    "type": "camera_ready",
    "date": "2027-01-14",
    "time": null,
@@ -94,7 +94,7 @@
    "tentative": false
   },
   {
-   "label": "Publication-Ready deadline",
+   "label": "Publication-Ready deadline (Authors upload final TAPS-approved version to PCS, including supplemental materials and optional video previews)",
    "type": "camera_ready",
    "date": "2027-02-18",
    "time": null,
